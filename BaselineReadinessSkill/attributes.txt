@@ -1,0 +1,1547 @@
+Name: WebServer.1.BlockHTTPPort, Value: Disabled
+Name: SecurityCertificate.5.SerialNumber, Value: E2:45:2E:B6:A5:80:23:4C:BE:20:2A:60:C8:BB:A7:96
+Name: Users.10.IpmiSerialPrivilege, Value: No Access
+Name: Users.23.Role, Value: ReadOnly
+Name: ADGroup.15.Role, Value: ReadOnly
+Name: Users.10.EnableSNMPv3Passphrase, Value: Disabled
+Name: SNMP.1.AgentCommunity, Value: public
+Name: Users.16.PasswordHashSalt, Value: 
+Name: IPMISerial.1.BaudRate, Value: 115200
+Name: LDAPRoleGroup.15.Role, Value: ReadOnly
+Name: SecurityCertificate.2.IssuerCommonName, Value: iDRAC10 Secured Component Verification
+Name: Autodiscovery.1.UnsolicitedIPChangeAnnounceRate, Value: 1 day
+Name: DelegatedAuth.1.ServerURL, Value: 
+Name: LDAPRoleGroup.9.Role, Value: ReadOnly
+Name: SecurityCertificate.8.SubjectCountryCode, Value: 
+Name: NIC.1.MTU, Value: 1500
+Name: ADGroup.10.Role, Value: ReadOnly
+Name: SFIConfig.1.Enable, Value: Enabled
+Name: Info.1.Version, Value: 1.30.10.50
+Name: Users.5.PasswordHashSalt, Value: 
+Name: IPBlocking.1.RangeMask5, Value: 255.255.255.0
+Name: VirtualConsole.1.CloseUnusedPort, Value: Disabled
+Name: SupportAssist.1.DefaultProtocol, Value: CIFS
+Name: SecurityCertificate.2.CertValidFrom, Value: Jul  1 03:35:49 2025 GMT
+Name: SecurityCertificate.8.SubjectOrganizationalUnit, Value: 
+Name: Users.12.PasswordHashSalt, Value: 
+Name: Users.25.PrivacyProtocol, Value: AES-256
+Name: Users.8.SNMPv3AuthenticationPassphrase, Value: None
+Name: ARP.1.Enable, Value: Enabled
+Name: Users.27.SolEnable, Value: Disabled
+Name: PCIeVDM.1.PCIIDList6, Value: 
+Name: IPBlocking.1.FailWindow, Value: 60
+Name: Users.28.SNMPv3PrivacyPassphrase, Value: None
+Name: SecurityCertificate.4.CertificateInstance, Value: 1
+Name: IPMILan.1.PrivLimit, Value: Administrator
+Name: IPBlocking.1.FailCount, Value: 3
+Name: Users.6.SourceIPTimeout, Value: 0
+Name: Security.1.CsrKeySize, Value: 3072
+Name: DelegatedAuth.2.Mode, Value: Mixed
+Name: Users.22.SNMPv3PrivacyPassphrase, Value: None
+Name: Users.10.AuthenticationProtocol, Value: SHA-384
+Name: PlatformCapability.1.FrontPanelCapable, Value: Enabled
+Name: RemoteHosts.1.SMTPServerIPAddress, Value: 0.0.0.0
+Name: Users.14.SolEnable, Value: Disabled
+Name: Users.29.Enable, Value: Disabled
+Name: Info.1.RollbackVersion, Value: 1.20.80.00
+Name: Users.12.Role, Value: ReadOnly
+Name: Users.31.IpmiSerialPrivilege, Value: No Access
+Name: Users.29.SourceIPTimeout, Value: 0
+Name: SNMP.1.SNMPProtocol, Value: All
+Name: Users.23.ProtocolEnable, Value: Disabled
+Name: IOIDOpt.1.VirtualAddressPersistencePolicyNonAuxPwrd, Value: WarmReset
+Name: UserDomain.2.Name, Value: 
+Name: SNMPAlert.3.SNMPv3UserID, Value: 0
+Name: RFS.1.IgnoreCertWarning, Value: Yes
+Name: Users.31.IPMIKey, Value: 
+Name: Roles.4.Privileges, Value: 1
+Name: Users.23.IpmiLanPrivilege, Value: No Access
+Name: DelegatedAuth.2.ServerURL, Value: 
+Name: Users.19.SourceIPTimeout, Value: 0
+Name: IPMISerial.1.EchoControl, Value: Enabled
+Name: Security.1.PasswordRequireSymbols, Value: Disabled
+Name: SwitchConnectionView.1.Enable, Value: Enabled
+Name: LDAPRoleGroup.1.DN, Value: 
+Name: ServiceModule.1.ServiceModuleState, Value: Not Running
+Name: IPv6.1.Gateway, Value: ::
+Name: SecurityCertificate.6.ExpiryState, Value: Valid
+Name: Info.1.CPLDVersion, Value: 107.120.104
+Name: SSH.1.Banner, Value: 
+Name: NTPConfigGroup.1.NTP1SecurityType, Value: Disabled
+Name: ARP.1.ListType, Value: Denylist
+Name: Roles.8.Name, Value: 
+Name: Users.11.AuthenticationProtocol, Value: SHA-384
+Name: SecurityCertificate.4.IssuerCommonName, Value: idrac-F8XLDB4
+Name: SupportAssist.1.SupportAssistEnableState, Value: Disabled
+Name: Racadm.1.Enable, Value: Enabled
+Name: SysInfo.1.POSTCode, Value: 81
+Name: Users.32.IpmiLanPrivilege, Value: No Access
+Name: Security.1.CsrOrganizationName, Value: 
+Name: SysInfo.1.POSTCodeTime, Value: 1784839693
+Name: Users.19.AuthenticationProtocol, Value: SHA-384
+Name: ACE.1.ChallengePassword, Value: None
+Name: UserDomain.30.Name, Value: 
+Name: LDAP.1.BindDN, Value: 
+Name: RFS.1.AttachMode, Value: Auto Attach
+Name: Users.24.Role, Value: ReadOnly
+Name: Users.3.SHA384v3Key, Value: 
+Name: WebServer.1.HttpsRedirection, Value: Enabled
+Name: SecurityCertificate.7.SubjectOrganization, Value: 
+Name: LDAPRoleGroup.10.DN, Value: 
+Name: Users.25.Password, Value: None
+Name: ADGroup.15.Domain, Value: 
+Name: LDAPRoleGroup.14.Role, Value: ReadOnly
+Name: PCIeVDM.1.PCIIDList1, Value: 
+Name: SupportAssist.1.PreferredLanguage, Value: English
+Name: UserDomain.3.Name, Value: 
+Name: Roles.9.Privileges, Value: 1
+Name: Security.1.CsrEmailAddr, Value: 
+Name: NIC.1.VLanPriority, Value: 0
+Name: DelegatedAuthDCM.2.PublicSigningKey, Value: 
+Name: Users.15.Password, Value: None
+Name: KMS.1.RedundantServerAddress5, Value: 
+Name: Users.23.SolEnable, Value: Disabled
+Name: Users.1.PrivacyProtocol, Value: AES-256
+Name: Users.9.SourceIPTimeout, Value: 0
+Name: Users.32.ProtocolEnable, Value: Disabled
+Name: ASRConfig.1.Enable, Value: Enabled
+Name: EmailAlert.1.Enable, Value: Disabled
+Name: Users.7.EnableSNMPv3Passphrase, Value: Disabled
+Name: RemoteHosts.1.SenderEmail, Value: 
+Name: Users.7.AuthenticationProtocol, Value: SHA-384
+Name: Users.18.PasswordHashSalt, Value: 
+Name: Users.13.PrivacyProtocol, Value: AES-256
+Name: SNMPTrapIPv4.3.DestIPv4Addr, Value: 0.0.0.0
+Name: WebServer.1.Timeout, Value: 1800
+Name: Users.5.IpmiSerialPrivilege, Value: No Access
+Name: SecurityCertificate.4.SubjectCommonName, Value: idrac-F8XLDB4
+Name: Roles.17.Name, Value: 
+Name: Users.10.SHA384v3Key, Value: 
+Name: Users.18.SolEnable, Value: Disabled
+Name: Users.2.SNMPv3PrivacyPassphrase, Value: None
+Name: Users.18.SourceIPTimeout, Value: 0
+Name: Users.19.SHA512v3Key, Value: 
+Name: SEKM.1.SupportStatus, Value: Installed
+Name: Users.18.SNMPv3AuthenticationPassphrase, Value: None
+Name: NIC.1.VLanID, Value: 1
+Name: Logging.1.LCDuplicateEventEnable, Value: Disabled
+Name: KMS.1.RedundantServerAddress2, Value: 
+Name: PlatformCapability.1.PowerMonitoringCapable, Value: Enabled
+Name: VNCServer.1.SSLEncryptionBitLength, Value: Disabled
+Name: Users.1.SourceIPTimeout, Value: 0
+Name: Users.29.SolEnable, Value: Disabled
+Name: NIC.1.LinkStatus, Value: Yes
+Name: Roles.27.Privileges, Value: 1
+Name: Users.27.SourceIPTimeout, Value: 0
+Name: LDAPRoleGroup.5.Role, Value: ReadOnly
+Name: Users.18.ProtocolEnable, Value: Disabled
+Name: SysLog.1.Port, Value: 514
+Name: Users.11.PrivacyProtocol, Value: AES-256
+Name: Users.2.SolEnable, Value: Enabled
+Name: IPv6.1.Address4, Value: ::
+Name: Users.16.SHA512v3Key, Value: 
+Name: DelegatedAuthDCM.1.ServerURL, Value: 
+Name: SecurityCertificate.3.SubjectOrganizationalUnit, Value: PowerEdge
+Name: IPMISOL.1.AccumulateInterval, Value: 10
+Name: Users.24.SolEnable, Value: Disabled
+Name: Users.26.UserName, Value: 
+Name: SecurityCertificate.7.CertValidTo, Value: Dec 19 01:24:58 2044 GMT
+Name: SCV.1.FirmwareCertificateVersion, Value: SCV 2.3.0
+Name: LDAPRoleGroup.3.DN, Value: 
+Name: PlatformCapability.1.AirFilterCapable, Value: NoFilter
+Name: Users.10.Role, Value: ReadOnly
+Name: Users.17.IPMIKey, Value: 
+Name: PlatformCapability.1.SharedStorageCapable, Value: Disabled
+Name: Users.31.PrivacyProtocol, Value: AES-256
+Name: SNMPAlert.8.SNMPv3UserID, Value: 0
+Name: Telco-EdgeServer.1.DryInput8Name, Value: DryInput8
+Name: KMS.1.RedundantKMIPPortNumber, Value: 5696
+Name: IPBlocking.1.RangeEnable4, Value: Disabled
+Name: Users.26.ProtocolEnable, Value: Disabled
+Name: ServiceModule.1.OSInfo, Value: Enabled
+Name: Telco-EdgeServer.1.DryInput4Name, Value: DryInput4
+Name: Users.27.IpmiLanPrivilege, Value: No Access
+Name: Users.12.SNMPv3PrivacyPassphrase, Value: None
+Name: NTPConfigGroup.1.NTPMaxDist, Value: 16
+Name: Roles.25.Name, Value: 
+Name: IPv6.1.Address10, Value: ::
+Name: SNMPTrapIPv6.2.State, Value: Disabled
+Name: IPv6.1.Enable, Value: Enabled
+Name: Users.32.SourceIPTimeout, Value: 0
+Name: DelegatedAuthDCM.1.Issuer, Value: 
+Name: VNCServer.1.MaxSessions, Value: 2
+Name: RFS.2.Image, Value: 
+Name: NIC.1.SharedNICScanTime, Value: 30
+Name: IPMISerial.1.FlowControl, Value: None
+Name: Users.15.IpmiLanPrivilege, Value: No Access
+Name: Users.2.ProtocolEnable, Value: Disabled
+Name: DelegatedAuthDCM.2.Issuer, Value: 
+Name: EmailAlert.4.Enable, Value: Disabled
+Name: SecurityCertificate.1.CertificateType, Value: FACTORY_IDENTITY_CERT
+Name: Users.8.Password, Value: None
+Name: RFS.1.Enable, Value: Enabled
+Name: Users.23.Enable, Value: Disabled
+Name: SupportAssist.1.DefaultUserName, Value: 
+Name: Users.10.ProtocolEnable, Value: Disabled
+Name: Users.3.Enable, Value: Disabled
+Name: Users.30.Enable, Value: Disabled
+Name: Users.23.UserName, Value: 
+Name: Roles.28.Name, Value: 
+Name: ADGroup.13.Name, Value: 
+Name: Users.5.IpmiLanPrivilege, Value: No Access
+Name: ADGroup.14.Name, Value: 
+Name: SecurityCertificate.5.SubjectOrganizationalUnit, Value: Edge
+Name: SEKM.1.iLKMStatus, Value: Disabled
+Name: Users.5.AuthenticationProtocol, Value: SHA-384
+Name: Network.1.AutoConfig, Value: Disabled
+Name: ActiveDirectory.1.GlobalCatalog3, Value: 
+Name: Users.4.Password, Value: None
+Name: Users.15.PasswordHashSalt, Value: 
+Name: Users.2.SNMPv3AuthenticationPassphrase, Value: None
+Name: Users.11.IpmiLanPrivilege, Value: No Access
+Name: Users.30.IpmiLanPrivilege, Value: No Access
+Name: ACE.1.Enable, Value: Disabled
+Name: SupportAssist.1.DefaultProtocolPort, Value: 0
+Name: Users.29.IpmiLanPrivilege, Value: No Access
+Name: ADGroup.11.Name, Value: 
+Name: RemoteHosts.1.SMTPPassword, Value: None
+Name: DelegatedAuthDCM.2.ServerURL, Value: 
+Name: SecurityCertificate.7.SubjectCommonName, Value: 
+Name: Network.1.DiscoveryLLDP, Value: Disabled
+Name: SNMPAlert.6.Destination, Value: 
+Name: SEKM.1.KeyAlgorithm, Value: AES-256
+Name: PCIeVDM.1.NVMeHotplugEnable, Value: Enabled
+Name: SecurityCertificate.4.IssuerState, Value: Texas
+Name: VirtualMedia.1.FloppyEmulation, Value: Disabled
+Name: ADGroup.9.Domain, Value: 
+Name: Users.21.Password, Value: None
+Name: Users.9.ProtocolEnable, Value: Disabled
+Name: Users.32.Enable, Value: Disabled
+Name: ADGroup.7.Role, Value: ReadOnly
+Name: IPv4.1.StaticDNS3, Value: 0.0.0.0
+Name: DelegatedAuth.2.Name, Value: 
+Name: Roles.16.Privileges, Value: 1
+Name: ServiceModule.1.ServiceModuleEnable, Value: Enabled
+Name: SecurityCertificate.5.SubjectCountryCode, Value: US
+Name: CertificateManagement.1.ExpiryNotificationInterval, Value: 30
+Name: SecurityCertificate.1.ExpiryState, Value: Valid
+Name: KMS.1.PrimaryServerAddress, Value: 
+Name: Users.10.IPMIKey, Value: 
+Name: IPv4.1.StaticDNS2, Value: 100.80.0.83
+Name: Users.20.ProtocolEnable, Value: Disabled
+Name: Users.7.PrivacyProtocol, Value: AES-256
+Name: Users.2.SHA384v3Key, Value: F47936725A6ACE043AB8097E1FBEB795F9FAFAA4FD482C291C3B73A9083E34E97AFCC268AD56231B27D9C5C5FD1AC5F8
+Name: IPBlocking.1.RangeAddr2, Value: 192.168.1.1
+Name: DelegatedAuth.1.Mode, Value: Mixed
+Name: EmailAlert.2.Enable, Value: Disabled
+Name: Users.8.Role, Value: ReadOnly
+Name: UserDomain.15.Name, Value: 
+Name: Users.1.UserName, Value: 
+Name: Users.26.IpmiLanPrivilege, Value: No Access
+Name: SecurityCertificate.3.SubjectState, Value: TX
+Name: SecurityCertificate.6.IssuerOrganizationalUnit, Value: 
+Name: Users.15.IPMIKey, Value: 
+Name: Users.16.UserName, Value: 
+Name: PlatformCapability.1.vFlashCapable, Value: Disabled
+Name: SecurityCertificate.7.CertificateType, Value: TPM_EK_ECC
+Name: Users.22.SolEnable, Value: Disabled
+Name: Users.9.IpmiLanPrivilege, Value: No Access
+Name: Users.1.SNMPv3AuthenticationPassphrase, Value: None
+Name: Roles.7.Name, Value: 
+Name: Users.20.PrivacyProtocol, Value: AES-256
+Name: WebServer.1.TitleBarOption, Value: Auto
+Name: IPBlocking.1.RangeAddr4, Value: 192.168.1.1
+Name: IPv6.1.DNS1, Value: ::
+Name: Users.5.SourceIPTimeout, Value: 0
+Name: Users.30.UserName, Value: 
+Name: DelegatedAuthDCM.1.ServiceEnabled, Value: Enabled
+Name: NTPConfigGroup.1.NTP3SecurityKey, Value: None
+Name: SecurityCertificate.4.CertificateType, Value: WEBSERVER_SSL
+Name: SecurityCertificate.8.IssuerCommonName, Value: NPCTxxx ECC384 LeafCA 022111
+Name: SecurityCertificate.5.IssuerCommonName, Value: Dell Identity-TPM SUBCA
+Name: Users.11.Role, Value: ReadOnly
+Name: ADGroup.6.Role, Value: ReadOnly
+Name: LDAP.1.Enable, Value: Disabled
+Name: SecurityCertificate.8.SubjectLocality, Value: 
+Name: Users.31.Enable, Value: Disabled
+Name: Users.5.SNMPv3PrivacyPassphrase, Value: None
+Name: VirtualConsole.1.AttachState, Value: Auto-attach
+Name: UserDomain.16.Name, Value: 
+Name: Users.17.SNMPv3AuthenticationPassphrase, Value: None
+Name: Users.28.SourceIPTimeout, Value: 0
+Name: IPv6.1.Address12, Value: ::
+Name: SPDM.1.CPUEnable, Value: Enabled
+Name: ADGroup.8.Role, Value: ReadOnly
+Name: Users.16.Enable, Value: Disabled
+Name: Users.26.Enable, Value: Disabled
+Name: Users.24.Enable, Value: Disabled
+Name: Telco-EdgeServer.1.DryInput7Name, Value: DryInput7
+Name: SNMPAlert.5.State, Value: Disabled
+Name: Roles.22.Name, Value: 
+Name: Users.25.ProtocolEnable, Value: Disabled
+Name: Users.13.SHA512v3Key, Value: 
+Name: Users.15.SHA512v3Key, Value: 
+Name: Users.18.AuthenticationProtocol, Value: SHA-384
+Name: ServiceModule.1.SSEventCorrelation, Value: Enabled
+Name: SNMPAlert.2.Destination, Value: 
+Name: NIC.1.AvailableFailoverList, Value: All;None;NIC.Slot.5-1-1;NIC.Slot.5-2-1;NIC.Slot.5
+Name: Users.1.AuthenticationProtocol, Value: SHA-384
+Name: SecurityCertificate.1.SubjectState, Value: Texas
+Name: IPMILan.1.AlertEnable, Value: Enabled
+Name: SecurityCertificate.1.IssuerOrganization, Value: Dell Technologies Inc.
+Name: Users.24.SourceIPTimeout, Value: 0
+Name: NIC.1.AvailableSelectionList, Value: Dedicated;NIC.Slot.5-1-1;NIC.Slot.5-2-1
+Name: KMS.1.RedundantServerAddress4, Value: 
+Name: IPMISOL.1.MinPrivilege, Value: Administrator
+Name: Users.11.ProtocolEnable, Value: Disabled
+Name: Users.14.SNMPv3PrivacyPassphrase, Value: None
+Name: SecurityCertificate.8.ExpiryState, Value: Valid
+Name: ActiveDirectory.1.DomainController2, Value: 
+Name: Users.8.ProtocolEnable, Value: Disabled
+Name: Users.13.SNMPv3PrivacyPassphrase, Value: None
+Name: PCIeVDM.1.DenyFQDD, Value: 
+Name: Users.2.Role, Value: Administrator
+Name: Users.32.Role, Value: ReadOnly
+Name: Users.2.Password, Value: None
+Name: Accelerator.1.ExtendedGPUInfo, Value: Disabled
+Name: LDAPRoleGroup.13.DN, Value: 
+Name: Users.15.SourceIPTimeout, Value: 0
+Name: Users.9.EnableSNMPv3Passphrase, Value: Disabled
+Name: UserDomain.24.Name, Value: 
+Name: Users.30.PrivacyProtocol, Value: AES-256
+Name: UserDomain.14.Name, Value: 
+Name: Users.20.SHA512v3Key, Value: 
+Name: SupportAssist.1.HostOSProxyPort, Value: 1
+Name: Users.8.IpmiSerialPrivilege, Value: No Access
+Name: Users.1.SNMPv3PrivacyPassphrase, Value: None
+Name: IPBlocking.1.RangeAddr5, Value: 192.168.1.1
+Name: SNMPTrapIPv4.4.State, Value: Disabled
+Name: IPv4.1.Gateway, Value: 100.80.191.254
+Name: Users.20.Password, Value: None
+Name: SNMP.1.AgentEnable, Value: Disabled
+Name: NTPConfigGroup.1.NTPEnable, Value: Disabled
+Name: SNMPTrapIPv4.1.DestIPv4Addr, Value: 0.0.0.0
+Name: SecurityCertificate.8.IssuerLocality, Value: 
+Name: Users.24.UserName, Value: 
+Name: Users.19.SHA384v3Key, Value: 
+Name: KMS.1.RedundantServerAddress7, Value: 
+Name: IPv4.1.StaticNetmask, Value: 255.255.254.0
+Name: Users.29.UserName, Value: 
+Name: WebServer.1.Http2Enable, Value: Disabled
+Name: SecurityCertificate.3.SubjectCountryCode, Value: US
+Name: Users.8.AuthenticationProtocol, Value: SHA-384
+Name: LDAPRoleGroup.6.Role, Value: ReadOnly
+Name: PlatformCapability.1.GridCurrentCapCapable, Value: Enabled
+Name: Users.28.IPMIKey, Value: 
+Name: SNMPAlert.7.SNMPv3UserID, Value: 0
+Name: Roles.6.Privileges, Value: 1
+Name: SNMPAlert.3.SNMPv3Username, Value: 
+Name: Roles.1.Name, Value: Administrator
+Name: Users.22.IpmiLanPrivilege, Value: No Access
+Name: Users.32.IpmiSerialPrivilege, Value: No Access
+Name: IPv6.1.StaticPrefixLength, Value: 64
+Name: Update.1.FwUpdatePath, Value: 
+Name: NTPConfigGroup.1.NTP2, Value: 
+Name: VNCServer.1.Port, Value: 5901
+Name: LDAPRoleGroup.3.Role, Value: ReadOnly
+Name: Users.30.EnableSNMPv3Passphrase, Value: Disabled
+Name: SecurityCertificate.1.IssuerLocality, Value: Round Rock
+Name: ADGroup.8.Domain, Value: 
+Name: SecurityCertificate.6.IssuerOrganization, Value: Dell Technologies Inc.
+Name: UserDomain.12.Name, Value: 
+Name: Roles.28.Privileges, Value: 1
+Name: SecurityCertificate.7.ExpiryState, Value: Valid
+Name: Users.27.SHA384v3Key, Value: 
+Name: SSH.1.Port, Value: 22
+Name: EmailAlert.4.Address, Value: 
+Name: SecurityCertificate.1.IssuerOrganizationalUnit, Value: 
+Name: Users.21.EnableSNMPv3Passphrase, Value: Disabled
+Name: Users.12.SHA512v3Key, Value: 
+Name: SecurityCertificate.5.SubjectCommonName, Value: www.dell.com
+Name: SNMPTrapIPv4.1.DestinationNum, Value: 1
+Name: SecurityCertificate.5.SubjectLocality, Value: Round Rock
+Name: SecurityCertificate.2.SubjectState, Value: TX
+Name: SecurityCertificate.8.IssuerOrganization, Value: Nuvoton Technology Corporation
+Name: IPv6.1.Address6, Value: ::
+Name: Info.1.RollbackBuild, Value: 01
+Name: SecurityCertificate.4.SerialNumber, Value: 4F:0C:3B:A6:9E:04:E6:82:61:D6:43:09:7C:DA:F2:76:31:1C:04:73
+Name: VNCServer.1.Timeout, Value: 300
+Name: Users.24.IpmiSerialPrivilege, Value: No Access
+Name: Roles.3.Name, Value: ReadOnly
+Name: SNMPAlert.1.Destination, Value: 
+Name: Users.9.SHA512v3Key, Value: 
+Name: NIC.1.Duplex, Value: Full
+Name: Users.12.SolEnable, Value: Disabled
+Name: Users.6.IpmiLanPrivilege, Value: No Access
+Name: IPv6.1.Address2, Value: ::
+Name: Roles.30.Name, Value: 
+Name: LDAPRoleGroup.2.DN, Value: 
+Name: ActiveDirectory.1.DomainController3, Value: 
+Name: RemoteHosts.1.SMTPAuthentication, Value: Disabled
+Name: PCIeVDM.1.PCIIDExtendedList, Value: 
+Name: UserDomain.1.Name, Value: 
+Name: Users.13.PasswordHashSalt, Value: 
+Name: Users.3.PasswordHashSalt, Value: 
+Name: SEKM.1.KeyCreationPolicy, Value: Key per iDRAC
+Name: IPv4.1.StaticAddress, Value: 100.80.191.41
+Name: PCIeVDM.1.FQDDDenyList, Value: 
+Name: Users.8.SHA512v3Key, Value: 
+Name: Users.7.Role, Value: ReadOnly
+Name: EmailAlert.3.Enable, Value: Disabled
+Name: Users.22.SHA384v3Key, Value: 
+Name: Info.1.IPMIVersion, Value: 2.0
+Name: NTPConfigGroup.1.NTP4SecurityType, Value: Disabled
+Name: Users.22.ProtocolEnable, Value: Disabled
+Name: Users.25.UserName, Value: 
+Name: Users.6.IPMIKey, Value: 
+Name: SysLog.1.PowerLogEnable, Value: Disabled
+Name: Users.3.EnableSNMPv3Passphrase, Value: Disabled
+Name: Users.14.SourceIPTimeout, Value: 0
+Name: PCIeVDM.1.PCIIDList3, Value: 
+Name: NTPConfigGroup.1.NTP2SecurityKeyNumber, Value: 1
+Name: Users.29.EnableSNMPv3Passphrase, Value: Disabled
+Name: Info.1.Name, Value: iDRAC
+Name: Users.20.SNMPv3AuthenticationPassphrase, Value: None
+Name: SecurityCertificate.6.SerialNumber, Value: B7:55:4E:24:BF:FB:74:4A:B9:6E:A4:D5:10:7B:05:DD
+Name: WebServer.1.Enable, Value: Enabled
+Name: Users.28.IpmiSerialPrivilege, Value: No Access
+Name: SEKMCert.1.SubjectAltName, Value: 
+Name: PlatformCapability.1.ControlStationCapable, Value: Disabled
+Name: SecurityCertificate.5.SubjectOrganization, Value: Dell Inc
+Name: Users.17.IpmiLanPrivilege, Value: No Access
+Name: VirtualConsole.1.LocalVideo, Value: Enabled
+Name: VirtualMedia.1.KeyEnable, Value: Disabled
+Name: Users.16.EnableSNMPv3Passphrase, Value: Disabled
+Name: ACE.1.EnrollmentAction, Value: Halt
+Name: Users.12.Password, Value: None
+Name: SysLog.1.secureserver1, Value: 
+Name: Users.20.SourceIPTimeout, Value: 0
+Name: SecurityCertificate.5.CertificateType, Value: TPM_IDEVID
+Name: Users.22.Password, Value: None
+Name: Users.28.Enable, Value: Disabled
+Name: Users.6.PrivacyProtocol, Value: AES-256
+Name: Time.1.DayLightOffset, Value: 0
+Name: PlatformCapability.1.CUPSCapable, Value: Enabled
+Name: OS-BMC.1.PTCapability, Value: Not Capable
+Name: Users.5.SNMPv3AuthenticationPassphrase, Value: None
+Name: ADGroup.12.Domain, Value: 
+Name: Users.14.IPMIKey, Value: 
+Name: Users.2.IpmiSerialPrivilege, Value: Administrator
+Name: Roles.31.Privileges, Value: 1
+Name: WebServer.1.ManualDNSEntry, Value: 
+Name: PlatformCapability.1.FrontPanelUSBCapable, Value: Enabled
+Name: Roles.32.Privileges, Value: 1
+Name: UserDomain.17.Name, Value: 
+Name: SecurityCertificate.8.SubjectOrganization, Value: 
+Name: Users.22.IPMIKey, Value: 
+Name: Users.5.ProtocolEnable, Value: Disabled
+Name: ServiceModule.1.WatchdogRecoveryAction, Value: None
+Name: DelegatedAuthConfig.1.JwkCacheTime, Value: 10800
+Name: Users.29.PrivacyProtocol, Value: AES-256
+Name: NIC.1.VLanEnable, Value: Disabled
+Name: InventoryHash.1.HWInventoryHash, Value: 
+Name: SecurityCertificate.2.CertificateType, Value: SCV_INVENTORY_CERT
+Name: SecurityCertificate.3.IssuerState, Value: Texas
+Name: Users.1.PasswordHashSalt, Value: 
+Name: Security.1.FIPSVersion, Value: OpenSSL FIPS Provider v3.1.2
+Name: SEKMCert.1.OrganizationName, Value: 
+Name: Users.18.Role, Value: ReadOnly
+Name: OS-BMC.1.UsbNicIpv6LinkLocal, Value: fe80::1234
+Name: Users.2.Enable, Value: Enabled
+Name: SecurityCertificate.5.CertificateInstance, Value: 1
+Name: SecurityCertificate.2.IssuerCountryCode, Value: US
+Name: AutoOSLockGroup.1.AutoOSLockState, Value: Enabled
+Name: SNMPTrapIPv4.3.DestinationNum, Value: 1
+Name: Racadm.1.MaxSessions, Value: 2
+Name: Users.26.Password, Value: None
+Name: Users.15.SNMPv3AuthenticationPassphrase, Value: None
+Name: LDAP.1.Connection, Value: StartTLS
+Name: Users.10.IpmiLanPrivilege, Value: No Access
+Name: SecurityCertificate.1.IssuerState, Value: Texas
+Name: Update.1.FwUpdateIPAddr, Value: 0.0.0.0
+Name: WebServer.1.SSLEncryptionBitLength, Value: 128-Bit or higher
+Name: SNMPAlert.6.State, Value: Disabled
+Name: SecurityCertificate.4.CertValidTo, Value: Nov  2 22:55:00 2035 GMT
+Name: Users.20.IPMIKey, Value: 
+Name: NIC.1.MACAddress, Value: 6c:3c:8c:93:31:11
+Name: RFS.2.Enable, Value: Enabled
+Name: Users.1.EnableSNMPv3Passphrase, Value: Disabled
+Name: SNMPAlert.5.SNMPv3UserID, Value: 0
+Name: Users.3.SourceIPTimeout, Value: 0
+Name: SPDM.1.ListType, Value: Allowlist
+Name: Users.7.Password, Value: None
+Name: Users.17.PasswordHashSalt, Value: 
+Name: Users.20.SHA384v3Key, Value: 
+Name: Users.17.SolEnable, Value: Disabled
+Name: EmailAlert.4.CustomMsg, Value: 
+Name: Users.24.AuthenticationProtocol, Value: SHA-384
+Name: SecurityCertificate.8.IssuerState, Value: 
+Name: Users.16.SNMPv3PrivacyPassphrase, Value: None
+Name: IPv6.1.Address1, Value: ::
+Name: SysLog.1.SysLogEnable, Value: Disabled
+Name: Users.23.IPMIKey, Value: 
+Name: Roles.19.Name, Value: 
+Name: Users.31.SolEnable, Value: Disabled
+Name: Users.25.SNMPv3PrivacyPassphrase, Value: None
+Name: DelegatedAuthDCM.1.PublicSigningKey, Value: 
+Name: VirtualConsole.1.Timeout, Value: 1800
+Name: Users.25.IPMIKey, Value: 
+Name: Roles.14.Privileges, Value: 1
+Name: Users.16.PrivacyProtocol, Value: AES-256
+Name: Users.19.SNMPv3AuthenticationPassphrase, Value: None
+Name: IPBlocking.1.RangeAddr3, Value: 192.168.1.1
+Name: ActiveDirectory.1.DomainController1, Value: 
+Name: Users.16.IPMIKey, Value: 
+Name: IPMILan.1.EncryptionKey, Value: 0000000000000000000000000000000000000000
+Name: NTPConfigGroup.1.NTP1SecurityKey, Value: None
+Name: IPMISOL.1.Enable, Value: Enabled
+Name: ARP.1.BusList, Value: 
+Name: Roles.9.Name, Value: 
+Name: SecurityCertificate.3.CertValidFrom, Value: Jul  1 03:38:21 2025 GMT
+Name: SysLog.1.securesyslogenable, Value: Disabled
+Name: SecurityCertificate.7.SubjectState, Value: 
+Name: SupportAssist.1.DefaultIPAddress, Value: 
+Name: Users.12.EnableSNMPv3Passphrase, Value: Disabled
+Name: PlatformCapability.1.ServerAllocationCapable, Value: Disabled
+Name: NIC.1.DedicatedNICScanTime, Value: 5
+Name: UserDomain.26.Name, Value: 
+Name: ADGroup.3.Name, Value: 
+Name: Users.6.Password, Value: None
+Name: Logging.1.SELBufferType, Value: Circular
+Name: Users.10.SHA512v3Key, Value: 
+Name: IPMILan.1.Enable, Value: Disabled
+Name: IPv6.1.Address13, Value: ::
+Name: RFS.1.WriteProtected, Value: Read Only
+Name: Users.29.SHA384v3Key, Value: 
+Name: VirtualConsole.1.ActiveSessions, Value: 0
+Name: Users.13.Password, Value: None
+Name: Users.9.AuthenticationProtocol, Value: SHA-384
+Name: Users.10.PrivacyProtocol, Value: AES-256
+Name: SecurityCertificate.7.SubjectOrganizationalUnit, Value: 
+Name: Users.29.SHA512v3Key, Value: 
+Name: SecurityCertificate.4.IssuerOrganization, Value: Dell Inc.
+Name: IPv6.1.Address8, Value: ::
+Name: Users.17.SHA512v3Key, Value: 
+Name: IPv6.1.AutoConfig, Value: Enabled
+Name: Users.12.PrivacyProtocol, Value: AES-256
+Name: VirtualConsole.1.MaxSessions, Value: 6
+Name: KMS.1.RedundantServerAddress3, Value: 
+Name: SEKMCert.1.StateName, Value: 
+Name: Users.30.PasswordHashSalt, Value: 
+Name: Users.19.PrivacyProtocol, Value: AES-256
+Name: ServiceModule.1.HostSNMPAlert, Value: Disabled
+Name: SecurityCertificate.2.CertValidTo, Value: Dec 30 14:43:34 2053 GMT
+Name: Users.24.Password, Value: None
+Name: SecurityCertificate.4.SubjectCountryCode, Value: US
+Name: Time.1.Timezone, Value: CST6CDT
+Name: Telemetry.1.EnableMetricInjection, Value: Disabled
+Name: SecurityCertificate.8.IssuerOrganizationalUnit, Value: 
+Name: NTPConfigGroup.1.NTP3SecurityKeyNumber, Value: 1
+Name: Users.12.SNMPv3AuthenticationPassphrase, Value: None
+Name: Users.28.Password, Value: None
+Name: ADGroup.2.Domain, Value: 
+Name: Users.13.Enable, Value: Disabled
+Name: Users.3.SNMPv3PrivacyPassphrase, Value: None
+Name: UserDomain.25.Name, Value: 
+Name: Users.20.SolEnable, Value: Disabled
+Name: Roles.8.Privileges, Value: 1
+Name: IPMILan.1.CommunityName, Value: public
+Name: SNMPTrapIPv6.3.DestinationNum, Value: 1
+Name: Users.5.SolEnable, Value: Disabled
+Name: IPBlocking.1.BlockEnable, Value: Enabled
+Name: SecurityCertificate.3.IssuerCountryCode, Value: US
+Name: SecurityCertificate.3.CertificateInstance, Value: 1
+Name: Security.1.CsrSubjectAltName, Value: 
+Name: ServerBoot.1.FirstBootDevice, Value: Normal
+Name: SEKM.1.SecurityMode, Value: None
+Name: Serial.1.NoAuth, Value: Disabled
+Name: SecurityCertificate.7.CertValidFrom, Value: Dec 19 01:24:58 2024 GMT
+Name: Users.27.Enable, Value: Disabled
+Name: Users.19.Enable, Value: Disabled
+Name: SysLog.1.Server2, Value: 
+Name: Users.11.UserName, Value: 
+Name: Users.9.IpmiSerialPrivilege, Value: No Access
+Name: Users.32.SNMPv3PrivacyPassphrase, Value: None
+Name: SecurityCertificate.1.CertificateInstance, Value: 1
+Name: Users.4.IpmiLanPrivilege, Value: No Access
+Name: Users.6.SolEnable, Value: Disabled
+Name: UserDomain.19.Name, Value: 
+Name: Users.23.PrivacyProtocol, Value: AES-256
+Name: Users.15.AuthenticationProtocol, Value: SHA-384
+Name: DelegatedAuth.2.PublicSigningKey, Value: 
+Name: SNMP.1.CustomEngineID, Value: 
+Name: Users.13.IpmiLanPrivilege, Value: No Access
+Name: PCIeVDM.1.PCIIDList4, Value: 
+Name: Roles.18.Name, Value: 
+Name: SecurityCertificate.3.SubjectOrganization, Value: Dell Technologies Inc.
+Name: Users.28.UserName, Value: 
+Name: NTPConfigGroup.1.NTP3SecurityType, Value: Disabled
+Name: ADGroup.5.Role, Value: ReadOnly
+Name: LDAP.1.CertValidationEnable, Value: Disabled
+Name: Users.26.AuthenticationProtocol, Value: SHA-384
+Name: RemoteHosts.1.ConnectionEncryption, Value: STARTTLS
+Name: SecurityCertificate.3.CertValidTo, Value: Dec 30 14:43:38 2053 GMT
+Name: UserDomain.36.Name, Value: 
+Name: SecurityCertificate.5.IssuerCountryCode, Value: US
+Name: SupportAssist.1.FilterAutoCollections, Value: No
+Name: IPv4.1.DHCPEnable, Value: Disabled
+Name: SecurityCertificate.2.SubjectOrganization, Value: Dell Technologies Inc.
+Name: PCIeVDM.1.BroadcastEnable, Value: Disabled
+Name: Users.16.Password, Value: None
+Name: EmailAlert.1.Address, Value: 
+Name: NTPConfigGroup.1.NTP1SecurityKeyNumber, Value: 1
+Name: LDAPRoleGroup.8.DN, Value: 
+Name: PlatformCapability.1.UserPowerCapCapable, Value: Enabled
+Name: Users.10.SourceIPTimeout, Value: 0
+Name: SSH.1.Enable, Value: Enabled
+Name: RemoteHosts.1.SMTPUserName, Value: 
+Name: Users.11.PasswordHashSalt, Value: 
+Name: PlatformCapability.1.PSGridMapSupport, Value: Enabled
+Name: SupportAssist.1.EmailOptIn, Value: Yes
+Name: Users.28.PasswordHashSalt, Value: 
+Name: Users.28.SHA512v3Key, Value: 
+Name: Users.25.EnableSNMPv3Passphrase, Value: Disabled
+Name: NTPConfigGroup.1.NTP2SecurityKey, Value: None
+Name: Users.17.SHA384v3Key, Value: 
+Name: EmailAlert.2.CustomMsg, Value: 
+Name: SNMP.1.SysContact, Value: support@dell.com
+Name: Users.27.SNMPv3PrivacyPassphrase, Value: None
+Name: VirtualMedia.1.MaxSessions, Value: 1
+Name: Network.1.OCPEnableSetting, Value: 
+Name: SecurityCertificate.5.CertValidTo, Value: Dec 30 14:07:02 2037 GMT
+Name: Autodiscovery.1.EnableIPChangeAnnounceFromUnicastDNS, Value: Enabled
+Name: SecurityCertificate.2.SubjectLocality, Value: 
+Name: ADGroup.11.Role, Value: ReadOnly
+Name: ADGroup.2.Role, Value: ReadOnly
+Name: Users.4.SHA384v3Key, Value: 
+Name: SEKMServices.1.PERCStatus, Value: Ready
+Name: Telco-EdgeServer.1.DryInput2Name, Value: DryInput2
+Name: ADGroup.15.Name, Value: 
+Name: IPBlocking.1.RangeMask, Value: 255.255.255.0
+Name: Autodiscovery.1.EnableIPChangeAnnounce, Value: Enabled
+Name: SEKM.1.VossSdpmReducedRebootSupport, Value: Supported
+Name: IPv4.1.DNS1, Value: 100.80.0.80
+Name: UserDomain.20.Name, Value: 
+Name: Network.1.DNSRacName, Value: idrac-F8XLDB4
+Name: SEKM.1.IPAddressInCertificate, Value: Disabled
+Name: Users.26.SourceIPTimeout, Value: 0
+Name: NTPConfigGroup.1.NTP1, Value: 
+Name: Users.31.SHA512v3Key, Value: 
+Name: Roles.15.Privileges, Value: 1
+Name: GUI.1.SecurityPolicyMessage, Value: By accessing this computer, you confirm that such access complies with your organization's security policy.
+Name: Users.17.Password, Value: None
+Name: Logging.1.LCLogAggregationTimeout, Value: 60
+Name: KMS.1.RedundantServerAddress1, Value: 
+Name: SecurityCertificate.3.IssuerOrganizationalUnit, Value: 
+Name: DefaultCredentialMitigationConfigGroup.1.DefaultCredentialMitigation, Value: Disabled
+Name: ADGroup.4.Role, Value: ReadOnly
+Name: Users.4.SNMPv3AuthenticationPassphrase, Value: None
+Name: LDAP.1.UUIDLDAPAttr, Value: 
+Name: Users.15.SNMPv3PrivacyPassphrase, Value: None
+Name: Roles.27.Name, Value: 
+Name: NIC.1.ActiveNIC, Value: Dedicated
+Name: USB.1.ZipPassword, Value: None
+Name: UserDomain.27.Name, Value: 
+Name: Users.9.Enable, Value: Disabled
+Name: PlatformCapability.1.UserPowerCapBoundCapable, Value: Enabled
+Name: SNMPTrapIPv6.3.State, Value: Disabled
+Name: Users.27.EnableSNMPv3Passphrase, Value: Disabled
+Name: Users.18.Password, Value: None
+Name: ADGroup.3.Role, Value: ReadOnly
+Name: SupportAssist.1.DefaultWorkgroupName, Value: 
+Name: Security.1.CsrCommonName, Value: 
+Name: Users.8.SNMPv3PrivacyPassphrase, Value: None
+Name: IPv6.1.StaticDNS2, Value: ::
+Name: Telco-EdgeServer.1.DryInput3Name, Value: DryInput3
+Name: Serial.1.HistorySize, Value: 8192
+Name: RedfishEventing.1.EventEnable, Value: Enabled
+Name: SecurityCertificate.6.CertificateInstance, Value: 1
+Name: IPBlocking.1.RangeAddr, Value: 192.168.1.1
+Name: SecurityCertificate.5.IssuerOrganizationalUnit, Value: 
+Name: PlatformCapability.1.FrontPortUSBConfiguration, Value: Disabled
+Name: IPv6.1.StaticDNS3, Value: ::
+Name: UserDomain.38.Name, Value: 
+Name: PlatformCapability.1.PDBPresence, Value: Disabled
+Name: Users.4.Enable, Value: Disabled
+Name: SEKMServices.1.VOSSStatus, Value: Ready
+Name: Roles.32.Name, Value: 
+Name: InventoryHash.1.HashCalculationInterval, Value: 15
+Name: Users.2.SourceIPTimeout, Value: 0
+Name: ActiveDirectory.1.GlobalCatalog1, Value: 
+Name: LDAPRoleGroup.8.Role, Value: ReadOnly
+Name: SNMPAlert.8.SNMPv3Username, Value: 
+Name: IPv6.1.LinkLocalAddress, Value: fe80::8832:3755:f606:20c7
+Name: UserDomain.13.Name, Value: 
+Name: EmailAlert.3.CustomMsg, Value: 
+Name: SecurityCertificate.7.SubjectLocality, Value: 
+Name: PlatformCapability.1.NICRoTCapable, Value: Disabled
+Name: Users.5.UserName, Value: 
+Name: RFS.1.Password, Value: None
+Name: LDAPRoleGroup.7.Role, Value: ReadOnly
+Name: Users.31.PasswordHashSalt, Value: 
+Name: Network.1.PingEnable, Value: Enabled
+Name: 8021XSecurity.1.Use8021XSecurity, Value: Enabled
+Name: SecurityCertificate.3.ExpiryState, Value: Valid
+Name: VirtualMedia.1.ActiveSessions, Value: 0
+Name: Users.20.IpmiLanPrivilege, Value: No Access
+Name: ACE.1.CA-URL, Value: 
+Name: Users.9.Role, Value: ReadOnly
+Name: Info.1.Description, Value: This system component provides a complete set of remote management functions for Dell PowerEdge Servers
+Name: SNMPAlert.2.SNMPv3UserID, Value: 0
+Name: SecurityCertificate.2.IssuerOrganizationalUnit, Value: 
+Name: LDAPRoleGroup.4.DN, Value: 
+Name: SecurityCertificate.4.ExpiryState, Value: Valid
+Name: Users.31.Password, Value: None
+Name: Network.1.DNSRegisterInterval, Value: 0
+Name: IPv6.1.StaticGateway, Value: ::
+Name: ADGroup.13.Domain, Value: 
+Name: Users.18.Enable, Value: Disabled
+Name: PCIeVDM.1.PCIIDList5, Value: 
+Name: Users.7.SHA512v3Key, Value: 
+Name: SupportAssist.1.RequestTechnicianForPartsDispatch, Value: No
+Name: KMS.1.iDRACPassword, Value: None
+Name: Users.3.IpmiSerialPrivilege, Value: No Access
+Name: SNMPTrapIPv6.2.DestIPv6Addr, Value: ::
+Name: Users.19.IpmiSerialPrivilege, Value: No Access
+Name: SecurityCertificate.4.SubjectLocality, Value: Round Rock
+Name: Security.1.PasswordMinimumLength, Value: 0
+Name: Security.1.MinimumPasswordScore, Value: Weak Protection
+Name: SNMPAlert.3.Destination, Value: 
+Name: Users.29.Password, Value: None
+Name: Users.10.UserName, Value: 
+Name: PlatformCapability.1.SystemCurrentCapCapable, Value: Enabled
+Name: NIC.1.DNSDomainName, Value: 
+Name: SEKMCert.1.UserId, Value: 
+Name: Users.12.Enable, Value: Disabled
+Name: Users.31.SourceIPTimeout, Value: 0
+Name: Users.27.PrivacyProtocol, Value: AES-256
+Name: PlatformCapability.1.WiFiCapable, Value: Enabled
+Name: Users.19.PasswordHashSalt, Value: 
+Name: Update.1.FwUpdateTFTPEnable, Value: Enabled
+Name: SNMPAlert.1.State, Value: Disabled
+Name: NIC.1.AutoDetect, Value: Disabled
+Name: LDAP.1.BindPassword, Value: None
+Name: RemoteHosts.1.MessageSubjectPrefix, Value: 
+Name: Users.23.SNMPv3AuthenticationPassphrase, Value: None
+Name: Users.11.IpmiSerialPrivilege, Value: No Access
+Name: RFS.2.MediaAttachState, Value: Detached
+Name: Users.5.Password, Value: None
+Name: Users.1.IpmiSerialPrivilege, Value: No Access
+Name: Users.1.IPMIKey, Value: 
+Name: Users.12.ProtocolEnable, Value: Disabled
+Name: Users.4.PrivacyProtocol, Value: AES-256
+Name: Users.23.Password, Value: None
+Name: SecurityCertificate.1.SubjectLocality, Value: Round Rock
+Name: SecurityCertificate.2.SubjectCountryCode, Value: US
+Name: LocalSecurity.1.LocalConfig, Value: Disabled
+Name: Users.21.ProtocolEnable, Value: Disabled
+Name: Users.32.SolEnable, Value: Disabled
+Name: Logging.1.LCLogAggregation, Value: Disabled
+Name: SupportAssist.1.RegistrationID, Value: 
+Name: UserDomain.18.Name, Value: 
+Name: Users.18.EnableSNMPv3Passphrase, Value: Disabled
+Name: SecurityCertificate.4.IssuerLocality, Value: Round Rock
+Name: InventoryHash.1.SWInventoryHash, Value: 
+Name: RFS.2.Password, Value: None
+Name: CertificateManagement.1.ExpiryNotificationFrequency, Value: 7
+Name: Users.13.ProtocolEnable, Value: Disabled
+Name: Network.1.TopologyLLDP, Value: Disabled
+Name: Users.28.SNMPv3AuthenticationPassphrase, Value: None
+Name: SecurityCertificate.6.SubjectCountryCode, Value: US
+Name: Users.20.EnableSNMPv3Passphrase, Value: Disabled
+Name: ActiveDirectory.1.CertValidationEnable, Value: Disabled
+Name: SupportAssist.1.NativeOSLogsCollectionSupported, Value: None
+Name: SupportAssist.1.HostOSProxyAddress, Value: 
+Name: Users.21.SNMPv3AuthenticationPassphrase, Value: None
+Name: Users.22.EnableSNMPv3Passphrase, Value: Disabled
+Name: UserDomain.6.Name, Value: 
+Name: Users.6.SNMPv3AuthenticationPassphrase, Value: None
+Name: SecurityCertificate.6.IssuerCommonName, Value: Dell Identity-TPM SUBCA
+Name: Users.22.PrivacyProtocol, Value: AES-256
+Name: Roles.29.Privileges, Value: 1
+Name: WebServer.1.HttpsPort, Value: 443
+Name: Users.21.UserName, Value: 
+Name: DelegatedAuthDCM.1.Mode, Value: Mixed
+Name: SysLog.1.Server3, Value: 
+Name: VirtualConsole.1.AccessPrivilege, Value: Deny Access
+Name: IPv6.1.AddressState, Value: Active
+Name: Users.17.SNMPv3PrivacyPassphrase, Value: None
+Name: Roles.4.Name, Value: 
+Name: Users.16.AuthenticationProtocol, Value: SHA-384
+Name: IPBlocking.1.RangeEnable, Value: Disabled
+Name: Users.23.EnableSNMPv3Passphrase, Value: Disabled
+Name: Users.25.PasswordHashSalt, Value: 
+Name: Info.1.ServiceIdentification, Value: 
+Name: SecurityCertificate.6.SubjectCommonName, Value: www.dell.com
+Name: Users.30.SourceIPTimeout, Value: 0
+Name: Users.11.SHA384v3Key, Value: 
+Name: Roles.13.Name, Value: 
+Name: SecurityCertificate.6.IssuerLocality, Value: Round Rock
+Name: Users.26.Role, Value: ReadOnly
+Name: Users.30.IPMIKey, Value: 
+Name: IPBlocking.1.RangeMask2, Value: 255.255.255.0
+Name: Users.14.UserName, Value: 
+Name: Roles.23.Privileges, Value: 1
+Name: Users.15.ProtocolEnable, Value: Disabled
+Name: ServiceModule.1.iDRACSSOLauncher, Value: Enabled
+Name: Users.12.SHA384v3Key, Value: 
+Name: Users.17.AuthenticationProtocol, Value: SHA-384
+Name: SEKM.1.KeyCachingStatus, Value: Key Not Cached
+Name: NIC.1.LinkTuning, Value: Autoneg
+Name: Users.8.PasswordHashSalt, Value: 
+Name: Users.15.Role, Value: ReadOnly
+Name: SEKMCert.1.CommonName, Value: 
+Name: Users.23.SHA384v3Key, Value: 
+Name: Users.14.AuthenticationProtocol, Value: SHA-384
+Name: RFS.1.User, Value: 
+Name: Users.8.PrivacyProtocol, Value: AES-256
+Name: PCIeVDM.1.PCIIDAllowOnlyList, Value: 
+Name: PCIeVDM.1.Enable, Value: Enabled
+Name: Users.2.PrivacyProtocol, Value: AES-256
+Name: Users.17.Enable, Value: Disabled
+Name: Roles.19.Privileges, Value: 1
+Name: IPv6.1.Address5, Value: ::
+Name: Users.19.IPMIKey, Value: 
+Name: Users.27.IPMIKey, Value: 
+Name: Security.1.SystemRepurposeControl, Value: Disabled
+Name: Users.28.AuthenticationProtocol, Value: SHA-384
+Name: Users.13.SNMPv3AuthenticationPassphrase, Value: None
+Name: Users.29.ProtocolEnable, Value: Disabled
+Name: IPv6URL.1.URL, Value: 
+Name: ADGroup.4.Domain, Value: 
+Name: Users.26.SHA384v3Key, Value: 
+Name: ADGroup.10.Name, Value: 
+Name: SSHCrypto.1.MACs, Value: umac-128-etm@openssh.com,hmac-sha2-256-etm@openssh.com,hmac-sha2-512-etm@openssh.com,umac-128@openssh.com,hmac-sha2-256,hmac-sha2-512
+Name: Users.19.IpmiLanPrivilege, Value: No Access
+Name: Users.21.IpmiLanPrivilege, Value: No Access
+Name: ServiceModule.1.LCLReplication, Value: Disabled
+Name: DelegatedAuthDCM.2.Name, Value: 
+Name: Roles.17.Privileges, Value: 1
+Name: Roles.1.Privileges, Value: 511
+Name: IPv6.1.Address14, Value: ::
+Name: Users.29.IpmiSerialPrivilege, Value: No Access
+Name: UserDomain.39.Name, Value: 
+Name: Users.18.IpmiLanPrivilege, Value: No Access
+Name: IPv6.1.PrefixLength, Value: 64
+Name: ServiceModule.1.WMIInfo, Value: Disabled
+Name: Autodiscovery.1.SendTestAnnouncement, Value: Disabled
+Name: LDAPRoleGroup.4.Role, Value: ReadOnly
+Name: Users.11.SNMPv3AuthenticationPassphrase, Value: None
+Name: Users.13.IPMIKey, Value: 
+Name: Users.30.Password, Value: None
+Name: SEKM.1.KeyIdentifierNMinusOne, Value: 
+Name: Users.7.UserName, Value: 
+Name: Users.5.EnableSNMPv3Passphrase, Value: Disabled
+Name: Users.32.PasswordHashSalt, Value: 
+Name: Users.16.IpmiSerialPrivilege, Value: No Access
+Name: Users.29.SNMPv3AuthenticationPassphrase, Value: None
+Name: WebServer.1.TitleBarOptionCustom, Value: 
+Name: Users.3.IpmiLanPrivilege, Value: No Access
+Name: SerialCapture.1.Enable, Value: Disabled
+Name: Users.12.IpmiLanPrivilege, Value: No Access
+Name: Users.22.UserName, Value: 
+Name: IPv6.1.Address9, Value: ::
+Name: Users.10.SNMPv3AuthenticationPassphrase, Value: None
+Name: Roles.24.Name, Value: 
+Name: Telco-EdgeServer.1.DryInput1Name, Value: DryInput1
+Name: Users.25.IpmiSerialPrivilege, Value: No Access
+Name: Users.3.SolEnable, Value: Disabled
+Name: LDAPRoleGroup.2.Role, Value: ReadOnly
+Name: ServiceModule.1.ChipsetSATASupported, Value: Enabled
+Name: Roles.15.Name, Value: 
+Name: SecurityCertificate.6.SubjectLocality, Value: Round Rock
+Name: LDAPRoleGroup.15.DN, Value: 
+Name: Users.6.AuthenticationProtocol, Value: SHA-384
+Name: Roles.20.Name, Value: 
+Name: Users.30.SolEnable, Value: Disabled
+Name: Security.1.PasswordRequireRegex, Value: 
+Name: ADGroup.1.Domain, Value: 
+Name: Users.1.SolEnable, Value: Disabled
+Name: Users.2.SHA512v3Key, Value: 956EDBE76EB49931AE55931398864A254D32BBA7F4871A4E6F02038F802983AE19FBB63A3D63960240CEC13A201EF69A14F706E80BC36E35EA7F2AFC1E729133
+Name: SecurityCertificate.2.SubjectCommonName, Value: PowerEdge Secured Component Verification Certificate F8XLDB4
+Name: SecurityCertificate.6.SubjectOrganizationalUnit, Value: Edge
+Name: Users.8.IpmiLanPrivilege, Value: No Access
+Name: SecurityCertificate.8.CertificateInstance, Value: 1
+Name: IPv6.1.AddressGenerationMode, Value: StablePrivacy
+Name: Users.15.SolEnable, Value: Disabled
+Name: Users.7.ProtocolEnable, Value: Disabled
+Name: Network.1.SupportedOCPList, Value: NIC.Slot.5;NIC.Slot.2
+Name: Roles.24.Privileges, Value: 1
+Name: Users.4.UserName, Value: 
+Name: Users.29.IPMIKey, Value: 
+Name: Users.13.UserName, Value: 
+Name: SecurityCertificate.6.IssuerCountryCode, Value: US
+Name: Users.7.SNMPv3AuthenticationPassphrase, Value: None
+Name: Serial.1.Enable, Value: Enabled
+Name: Serial.1.FlowControl, Value: None
+Name: SecurityCertificate.4.IssuerOrganizationalUnit, Value: Remote Access Group
+Name: SecurityCertificate.1.SubjectOrganizationalUnit, Value: 
+Name: SysLog.1.secureport, Value: 6514
+Name: Users.10.SolEnable, Value: Disabled
+Name: EmailAlert.1.CustomMsg, Value: 
+Name: PlatformCapability.1.Telco-EdgeCapable, Value: Disabled
+Name: ServerBoot.1.BootOnce, Value: Enabled
+Name: Users.9.Password, Value: None
+Name: Roles.2.Name, Value: Operator
+Name: DelegatedAuthDCM.1.Name, Value: 
+Name: KMS.1.iDRACUserName, Value: 
+Name: ADGroup.10.Domain, Value: 
+Name: Users.14.Password, Value: None
+Name: Users.31.SNMPv3PrivacyPassphrase, Value: None
+Name: Users.24.SNMPv3PrivacyPassphrase, Value: None
+Name: Users.8.SolEnable, Value: Disabled
+Name: Users.8.IPMIKey, Value: 
+Name: Users.8.SourceIPTimeout, Value: 0
+Name: Users.7.SourceIPTimeout, Value: 0
+Name: Users.25.Role, Value: ReadOnly
+Name: ServiceModule.1.ServiceModuleVersion, Value: NA
+Name: SEKMServices.1.HBAStatus, Value: Not Supported
+Name: SNMPAlert.8.State, Value: Disabled
+Name: Users.25.SourceIPTimeout, Value: 0
+Name: DelegatedAuth.2.ServiceEnabled, Value: Enabled
+Name: Security.1.MaxIPMIBootstrapCredentialAccounts, Value: 2
+Name: Users.17.IpmiSerialPrivilege, Value: No Access
+Name: LDAPRoleGroup.10.Role, Value: ReadOnly
+Name: KMS.1.Timeout, Value: 10
+Name: Users.21.Enable, Value: Disabled
+Name: Roles.21.Privileges, Value: 1
+Name: IPMISerial.1.DeleteControl, Value: Disabled
+Name: SNMPAlert.3.State, Value: Disabled
+Name: UserDomain.11.Name, Value: 
+Name: LDAPRoleGroup.5.DN, Value: 
+Name: Roles.5.Privileges, Value: 1
+Name: SNMPTrapIPv6.1.DestIPv6Addr, Value: ::
+Name: Serial.1.BaudRate, Value: 115200
+Name: PCIeVDM.1.PCIIDDenyList, Value: 
+Name: SEKM.1.KeyCachingPolicy, Value: No Caching
+Name: IPv4.1.Address, Value: 100.80.191.41
+Name: PlatformCapability.1.SDPMCapable, Value: Enabled
+Name: Users.26.IPMIKey, Value: 
+Name: PlatformCapability.1.PowerBudgetCapable, Value: Enabled
+Name: Users.6.SHA384v3Key, Value: 
+Name: ADGroup.14.Role, Value: ReadOnly
+Name: SysInfo.1.SystemRev, Value: 0
+Name: Roles.20.Privileges, Value: 1
+Name: Telco-EdgeServer.1.DryInput5Name, Value: DryInput5
+Name: Users.28.IpmiLanPrivilege, Value: No Access
+Name: Redfish.1.NumericDynamicSegmentsEnable, Value: Disabled
+Name: Users.29.PasswordHashSalt, Value: 
+Name: Users.18.UserName, Value: 
+Name: Roles.12.Name, Value: 
+Name: SNMPAlert.7.SNMPv3Username, Value: 
+Name: Users.21.Role, Value: ReadOnly
+Name: Users.12.AuthenticationProtocol, Value: SHA-384
+Name: WebServer.1.CustomCipherString, Value: 
+Name: SupportAssist.1.HostOSProxyPassword, Value: None
+Name: Users.14.IpmiSerialPrivilege, Value: No Access
+Name: Users.13.SourceIPTimeout, Value: 0
+Name: PlatformCapability.1.BackupRestoreCapable, Value: Disabled
+Name: SecurityCertificate.1.SerialNumber, Value: 05:22:00:00:00:00:A5:79
+Name: SecurityCertificate.1.CertValidFrom, Value: Apr 10 18:47:45 2025 GMT
+Name: Users.2.UserName, Value: root
+Name: SNMPTrapIPv4.3.State, Value: Disabled
+Name: SecurityCertificate.4.SubjectState, Value: Texas
+Name: SecurityCertificate.5.SubjectState, Value: TX
+Name: SecurityCertificate.3.SubjectLocality, Value: 
+Name: ADGroup.9.Role, Value: ReadOnly
+Name: LDAPRoleGroup.6.DN, Value: 
+Name: Users.14.Role, Value: ReadOnly
+Name: Info.1.HWModel, Value: iDRAC 10
+Name: NTPConfigGroup.1.NTP2SecurityType, Value: Disabled
+Name: ADGroup.4.Name, Value: 
+Name: Users.18.IpmiSerialPrivilege, Value: No Access
+Name: IPv4.1.DNSFromDHCP, Value: Disabled
+Name: LDAP.1.GroupAttributeIsDN, Value: Enabled
+Name: Users.19.SNMPv3PrivacyPassphrase, Value: None
+Name: Users.19.SolEnable, Value: Disabled
+Name: Roles.26.Privileges, Value: 1
+Name: Users.22.Enable, Value: Disabled
+Name: SNMP.1.AlertPort, Value: 162
+Name: Users.26.SNMPv3AuthenticationPassphrase, Value: None
+Name: SNMP.1.DiscoveryPort, Value: 161
+Name: Roles.3.Privileges, Value: 1
+Name: Roles.12.Privileges, Value: 1
+Name: SNMPTrapIPv6.1.State, Value: Disabled
+Name: Users.32.AuthenticationProtocol, Value: SHA-384
+Name: KMS.1.RedundantServerAddress8, Value: 
+Name: Users.3.AuthenticationProtocol, Value: SHA-384
+Name: SEKM.1.KeyIdentifierN, Value: 
+Name: Users.8.SHA384v3Key, Value: 
+Name: SerialRedirection.1.QuitKey, Value: ^\
+Name: Security.1.PasswordRequireUpperCase, Value: Disabled
+Name: Users.31.Role, Value: ReadOnly
+Name: VirtualConsole.1.CrashVideoCaptureEnable, Value: Enabled
+Name: SEKMServices.1.OverallStatus, Value: Ready
+Name: Users.1.IpmiLanPrivilege, Value: No Access
+Name: SecurityCertificate.1.CertValidTo, Value: Dec 30 00:00:10 2053 GMT
+Name: SecurityCertificate.6.SubjectOrganization, Value: Dell Inc
+Name: Users.3.Password, Value: None
+Name: Users.19.UserName, Value: 
+Name: Users.30.ProtocolEnable, Value: Disabled
+Name: IDModule.1.AllowUpdate, Value: Enabled
+Name: 8021XSecurity.1.MacSecCapable, Value: Disabled
+Name: Serial.1.IdleTimeout, Value: 300
+Name: ADGroup.5.Domain, Value: 
+Name: Users.16.IpmiLanPrivilege, Value: No Access
+Name: Users.29.AuthenticationProtocol, Value: SHA-384
+Name: IOIDOpt.1.StorageTargetPersistencePolicy, Value: WarmReset, ColdReset, ACPowerLoss
+Name: ADGroup.12.Role, Value: ReadOnly
+Name: RedfishEventing.1.DeliveryRetryIntervalInSeconds, Value: 5
+Name: SEKMCert.1.LocalityName, Value: 
+Name: Users.23.PasswordHashSalt, Value: 
+Name: Users.28.Role, Value: ReadOnly
+Name: IPMISerial.1.LineEdit, Value: Enabled
+Name: Users.6.PasswordHashSalt, Value: 
+Name: NIC.1.Enable, Value: Enabled
+Name: SSHCrypto.1.KexAlgorithms, Value: curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521
+Name: IPMISOL.1.SendThreshold, Value: 255
+Name: Users.27.PasswordHashSalt, Value: 
+Name: EmailAlert.2.Address, Value: 
+Name: ADGroup.7.Name, Value: 
+Name: Users.14.SHA384v3Key, Value: 
+Name: Users.21.SHA384v3Key, Value: 
+Name: VNCServer.1.Enable, Value: Disabled
+Name: Racadm.1.Timeout, Value: 60
+Name: IPv6.1.StaticAddress1, Value: ::
+Name: Users.4.Role, Value: ReadOnly
+Name: Users.4.PasswordHashSalt, Value: 
+Name: PlatformCapability.1.NicVLANCapable, Value: Both
+Name: Users.6.SNMPv3PrivacyPassphrase, Value: None
+Name: IPBlocking.1.RangeMask4, Value: 255.255.255.0
+Name: SEKMCert.1.EmailAddress, Value: 
+Name: Users.30.Role, Value: ReadOnly
+Name: NTPConfigGroup.1.NTP4SecurityKey, Value: None
+Name: Roles.10.Privileges, Value: 1
+Name: WebServer.1.HttpPort, Value: 80
+Name: Users.7.SNMPv3PrivacyPassphrase, Value: None
+Name: LDAPRoleGroup.14.DN, Value: 
+Name: IPv6.1.Address7, Value: ::
+Name: Logging.1.SELOEMEventFilterEnable, Value: Disabled
+Name: Users.15.IpmiSerialPrivilege, Value: No Access
+Name: Users.9.IPMIKey, Value: 
+Name: UserDomain.33.Name, Value: 
+Name: ADGroup.6.Domain, Value: 
+Name: SNMPAlert.4.SNMPv3Username, Value: 
+Name: Users.5.PrivacyProtocol, Value: AES-256
+Name: SecurityCertificate.8.CertValidFrom, Value: Dec 19 01:24:58 2024 GMT
+Name: RFS.1.Image, Value: 
+Name: Users.22.SourceIPTimeout, Value: 0
+Name: ServiceModule.1.EnableOSMetricInjection, Value: Disabled
+Name: Users.26.SNMPv3PrivacyPassphrase, Value: None
+Name: SEKMCert.1.CertificateStatus, Value: NOT_PENDING
+Name: Users.1.Enable, Value: Disabled
+Name: IPv4.1.Enable, Value: Enabled
+Name: Users.24.SNMPv3AuthenticationPassphrase, Value: None
+Name: Users.30.SHA384v3Key, Value: 
+Name: KMS.1.KMIPPortNumber, Value: 5696
+Name: Users.5.Role, Value: ReadOnly
+Name: ActiveDirectory.1.DCLookupByUserDomain, Value: Enabled
+Name: WebServer.1.LowerEncryptionBitLength, Value: Enabled
+Name: SupportAssist.1.DefaultPassword, Value: None
+Name: Users.3.SNMPv3AuthenticationPassphrase, Value: None
+Name: Users.32.EnableSNMPv3Passphrase, Value: Disabled
+Name: Users.18.IPMIKey, Value: 
+Name: SNMPAlert.4.State, Value: Disabled
+Name: SNMP.1.TrapFormat, Value: SNMPv1
+Name: Users.4.ProtocolEnable, Value: Disabled
+Name: Info.1.Type, Value: 17G Monolithic
+Name: Users.30.IpmiSerialPrivilege, Value: No Access
+Name: RFS.2.User, Value: 
+Name: Users.5.SHA512v3Key, Value: 
+Name: SecurityCertificate.8.IssuerCountryCode, Value: TW
+Name: Users.7.SolEnable, Value: Disabled
+Name: Users.26.SolEnable, Value: Disabled
+Name: VirtualMedia.1.Enable, Value: Enabled
+Name: SupportAssist.1.iDRACFirstPowerUpDateTime, Value: 
+Name: Redfish.1.BasicAuthState, Value: Unadvertised
+Name: Users.9.PrivacyProtocol, Value: AES-256
+Name: Users.13.IpmiSerialPrivilege, Value: No Access
+Name: Users.10.Enable, Value: Disabled
+Name: Users.22.Role, Value: ReadOnly
+Name: Users.12.IPMIKey, Value: 
+Name: LDAPRoleGroup.13.Role, Value: ReadOnly
+Name: Users.17.Role, Value: ReadOnly
+Name: Users.11.Enable, Value: Disabled
+Name: Users.25.SHA512v3Key, Value: 
+Name: Users.29.Role, Value: ReadOnly
+Name: Users.12.UserName, Value: 
+Name: Users.22.IpmiSerialPrivilege, Value: No Access
+Name: Users.29.SNMPv3PrivacyPassphrase, Value: None
+Name: Users.26.PrivacyProtocol, Value: AES-256
+Name: LDAPRoleGroup.11.Role, Value: ReadOnly
+Name: Users.2.PasswordHashSalt, Value: 5tB5gqv0F1cyzrfjHeXJdLUkHdaf3D5tgpA8yyQEXMI=|C6TWq0fL1ah5rWlqJZ3McfBtRY8DFKjx0tj1k3Kk14Q=
+Name: UserDomain.22.Name, Value: 
+Name: Users.31.UserName, Value: 
+Name: Users.10.SNMPv3PrivacyPassphrase, Value: None
+Name: Users.18.SNMPv3PrivacyPassphrase, Value: None
+Name: WebServer.1.MaxNumberOfSessions, Value: 8
+Name: ServiceModule.1.OMSAPresence, Value: NA
+Name: USB.1.ConfigurationXML, Value: Enabled while server has default credential settings only
+Name: Users.20.Role, Value: ReadOnly
+Name: Security.1.IPMIBootstrapCredentialProvisioning, Value: Disabled
+Name: Roles.2.Privileges, Value: 499
+Name: SEKM.1.SEKMStatus, Value: Disabled
+Name: Roles.5.Name, Value: 
+Name: Users.3.PrivacyProtocol, Value: AES-256
+Name: Users.12.SourceIPTimeout, Value: 0
+Name: LDAPRoleGroup.11.DN, Value: 
+Name: ACE.1.ProtocolType, Value: NA
+Name: Users.24.IpmiLanPrivilege, Value: No Access
+Name: Users.4.SourceIPTimeout, Value: 0
+Name: RFS.2.AttachMode, Value: Auto Attach
+Name: SEKMServices.1.NVMeStatus, Value: Ready
+Name: Users.27.Role, Value: ReadOnly
+Name: PlatformCapability.1.LCDCapable, Value: Disabled
+Name: SecurityCertificate.1.SubjectOrganization, Value: Dell Technologies Inc.
+Name: ACE.1.EnrollmentStatus, Value: None
+Name: Users.14.PasswordHashSalt, Value: 
+Name: IPMISerial.1.HandshakeControl, Value: Enabled
+Name: Autodiscovery.1.EnableIPChangeAnnounceFromDHCP, Value: Enabled
+Name: LDAPRoleGroup.7.DN, Value: 
+Name: Users.21.SHA512v3Key, Value: 
+Name: Info.1.HWRev, Value: 0.01
+Name: LocalSecurity.1.PrebootConfig, Value: Disabled
+Name: SSH.1.Timeout, Value: 1800
+Name: PlatformCapability.1.ExtendedInfoCapable, Value: Disabled
+Name: Users.12.IpmiSerialPrivilege, Value: No Access
+Name: SecurityCertificate.5.IssuerState, Value: Texas
+Name: OS-BMC.1.LomP2PEnable, Value: Disabled
+Name: SecurityCertificate.3.IssuerLocality, Value: Round Rock
+Name: ServiceModule.1.HostSNMPOMSAAlert, Value: Disabled
+Name: Users.32.SHA512v3Key, Value: 
+Name: Users.28.ProtocolEnable, Value: Disabled
+Name: Telco-EdgeServer.1.DryInput6Name, Value: DryInput6
+Name: Users.27.IpmiSerialPrivilege, Value: No Access
+Name: UserDomain.32.Name, Value: 
+Name: SysInfo.1.LocalConsoleLockOut, Value: 1
+Name: RedfishEventing.1.DeliveryRetryAttempts, Value: 3
+Name: Users.10.PasswordHashSalt, Value: 
+Name: SecurityCertificate.7.SubjectCountryCode, Value: 
+Name: Users.3.SHA512v3Key, Value: 
+Name: SEKMCert.1.OrganizationUnit, Value: 
+Name: NIC.1.SelectionByFQDD, Value: Dedicated
+Name: SEKMCert.1.CountryCode, Value: US
+Name: SNMPAlert.6.SNMPv3UserID, Value: 0
+Name: Users.15.SHA384v3Key, Value: 
+Name: Info.1.Build, Value: 29
+Name: SecurityCertificate.8.SerialNumber, Value: 6F:6E:4D:8D:65:08:D5:6E:C8:C2
+Name: WebServer.1.TLSProtocol, Value: TLS 1.2 and Higher
+Name: UserDomain.35.Name, Value: 
+Name: NIC.1.FailoverByFQDD, Value: None
+Name: IPBlocking.1.RangeEnable3, Value: Disabled
+Name: Users.31.SNMPv3AuthenticationPassphrase, Value: None
+Name: ActiveDirectory.1.DCLookupDomainName, Value: 
+Name: Users.15.EnableSNMPv3Passphrase, Value: Disabled
+Name: ADGroup.13.Role, Value: ReadOnly
+Name: IPBlocking.1.RangeEnable5, Value: Disabled
+Name: Network.1.DUID, Value: 00:01:00:01:2f:f7:3c:df:6c:3c:8c:93:31:11
+Name: IOIDOpt.1.PersistencePolicyOnPartReplacement, Value: Enabled
+Name: Network.1.StaticDNSDomainName, Value: 
+Name: SPDM.1.Enable, Value: Enabled
+Name: SecurityCertificate.3.SubjectCommonName, Value: PowerEdge Firmware Certificate F8XLDB4
+Name: IPv4.1.StaticGateway, Value: 100.80.191.254
+Name: UserDomain.7.Name, Value: 
+Name: UserDomain.37.Name, Value: 
+Name: Roles.11.Privileges, Value: 1
+Name: Users.15.PrivacyProtocol, Value: AES-256
+Name: Users.16.Role, Value: ReadOnly
+Name: 8021XSecurity.1.ValidateAuthenticationServerCertificate, Value: Disabled
+Name: Roles.13.Privileges, Value: 1
+Name: ADGroup.14.Domain, Value: 
+Name: Users.21.SolEnable, Value: Disabled
+Name: Users.8.UserName, Value: 
+Name: Users.1.SHA384v3Key, Value: 
+Name: Users.13.AuthenticationProtocol, Value: SHA-384
+Name: IPMISerial.1.InputNewLineSeq, Value: Enter
+Name: Serial.1.Command, Value: 
+Name: PlatformCapability.1.LiveScanCapable, Value: Enabled
+Name: Users.4.SNMPv3PrivacyPassphrase, Value: None
+Name: SSHCrypto.1.Ciphers, Value: chacha20-poly1305@openssh.com,aes128-ctr,aes192-ctr,aes256-ctr,aes128-gcm@openssh.com,aes256-gcm@openssh.com
+Name: IDModule.1.BrandStatus, Value: 0
+Name: ADGroup.12.Name, Value: 
+Name: SecurityCertificate.7.IssuerCommonName, Value: NPCTxxx ECC384 LeafCA 022111
+Name: VirtualMedia.1.BootOnce, Value: Disabled
+Name: SecurityCertificate.2.IssuerLocality, Value: Round Rock
+Name: Users.20.PasswordHashSalt, Value: 
+Name: IPv6.1.DNS2, Value: ::
+Name: IPv6.1.DNSFromDHCP6, Value: Enabled
+Name: SSH.1.MaxSessions, Value: 4
+Name: Roles.11.Name, Value: 
+Name: CertificateManagement.1.ExpiryNotificationSupport, Value: Enabled
+Name: IOIDOpt.1.IOIDOptEnable, Value: Disabled
+Name: VNCServer.1.Password, Value: None
+Name: KMS.1.RedundantServerAddress6, Value: 
+Name: USB.1.PortStatus, Value: Enabled
+Name: IPBlocking.1.RangeEnable2, Value: Disabled
+Name: Users.18.SHA384v3Key, Value: 
+Name: Users.24.SHA384v3Key, Value: 
+Name: NIC.1.SwitchConnection, Value: e8:b2:65:eb:54:5b
+Name: SNMPAlert.7.State, Value: Disabled
+Name: Users.19.Password, Value: None
+Name: DelegatedAuth.1.Name, Value: 
+Name: Users.9.SolEnable, Value: Disabled
+Name: Users.31.SHA384v3Key, Value: 
+Name: ADGroup.11.Domain, Value: 
+Name: Users.24.EnableSNMPv3Passphrase, Value: Disabled
+Name: ServiceModule.1.HostSNMPGet, Value: Disabled
+Name: DelegatedAuth.1.ServiceEnabled, Value: Enabled
+Name: Users.18.PrivacyProtocol, Value: AES-256
+Name: SecurityCertificate.5.IssuerLocality, Value: Round Rock
+Name: Users.31.AuthenticationProtocol, Value: SHA-384
+Name: IPMISerial.1.NewLineSeq, Value: CR-LF
+Name: Users.6.SHA512v3Key, Value: 
+Name: UserDomain.31.Name, Value: 
+Name: SecurityCertificate.6.CertValidFrom, Value: Jul  1 03:19:42 2025 GMT
+Name: SecurityCertificate.1.IssuerCommonName, Value: Dell Identity-HWID V3 SUBCA
+Name: Users.13.EnableSNMPv3Passphrase, Value: Disabled
+Name: Users.20.IpmiSerialPrivilege, Value: No Access
+Name: Roles.23.Name, Value: 
+Name: Users.27.SNMPv3AuthenticationPassphrase, Value: None
+Name: Users.28.EnableSNMPv3Passphrase, Value: Disabled
+Name: SecurityCertificate.8.SubjectState, Value: 
+Name: SNMPAlert.7.Destination, Value: 
+Name: SCV.1.CertificateVersion, Value: SCV 2.3.0
+Name: IPv6.1.StaticDNS1, Value: ::
+Name: EmailAlert.3.Address, Value: 
+Name: DelegatedAuth.2.Issuer, Value: 
+Name: Users.14.SNMPv3AuthenticationPassphrase, Value: None
+Name: UserDomain.34.Name, Value: 
+Name: UserDomain.40.Name, Value: 
+Name: SNMPAlert.6.SNMPv3Username, Value: 
+Name: VirtualMedia.1.EncryptEnable, Value: Enabled
+Name: IPMISerial.1.ChanPrivLimit, Value: Administrator
+Name: ADGroup.3.Domain, Value: 
+Name: Info.1.Product, Value: Integrated Dell Remote Access Controller
+Name: ADGroup.2.Name, Value: 
+Name: Users.6.Role, Value: ReadOnly
+Name: OS-BMC.1.UsbP2PEnable, Value: Enabled
+Name: ADGroup.7.Domain, Value: 
+Name: Users.28.SolEnable, Value: Disabled
+Name: Users.24.SHA512v3Key, Value: 
+Name: ServiceModule.1.iDRACHardReset, Value: Enabled
+Name: Roles.29.Name, Value: 
+Name: SNMPTrapIPv4.1.State, Value: Disabled
+Name: ADGroup.9.Name, Value: 
+Name: IPv4.1.DNS2, Value: 100.80.0.83
+Name: Users.19.EnableSNMPv3Passphrase, Value: Disabled
+Name: RFS.1.MediaAttachState, Value: Detached
+Name: SecurityCertificate.3.IssuerCommonName, Value: iDRAC10 Secured Component Verification
+Name: Users.3.IPMIKey, Value: 
+Name: PlatformCapability.1.PMBUSCapablePSU, Value: Enabled
+Name: Users.15.UserName, Value: 
+Name: SecurityCertificate.2.IssuerOrganization, Value: Dell Technologies Inc.
+Name: SEKM.1.RekeyMode, Value: Manual Rekey
+Name: 8021XSecurity.1.MacSecActive, Value: No
+Name: Users.21.PasswordHashSalt, Value: 
+Name: Roles.22.Privileges, Value: 1
+Name: ActiveDirectory.1.Connection, Value: StartTLS
+Name: SysLog.1.PowerLogInterval, Value: 5
+Name: Roles.14.Name, Value: 
+Name: SEKM.1.KMSKeyPurgePolicy, Value: Keep All Keys
+Name: Users.5.Enable, Value: Disabled
+Name: DelegatedAuth.1.PublicSigningKey, Value: 
+Name: RemoteHosts.1.SMTPPort, Value: 25
+Name: Users.1.Password, Value: None
+Name: SNMP.1.EngineID, Value: 0x80001f888047a53250a2e1076900000000
+Name: LDAP.1.SearchFilter, Value: 
+Name: VirtualConsole.1.LocalDisable, Value: Disabled
+Name: IOIDOpt.1.InitiatorPersistencePolicy, Value: WarmReset, ColdReset, ACPowerLoss
+Name: Users.3.UserName, Value: 
+Name: SupportAssist.1.ProSupportPlusRecommendationsReport, Value: Disabled
+Name: Users.4.IpmiSerialPrivilege, Value: No Access
+Name: UserDomain.23.Name, Value: 
+Name: SecurityCertificate.5.ExpiryState, Value: Valid
+Name: SecurityCertificate.4.SubjectOrganization, Value: Dell Inc.
+Name: Users.23.IpmiSerialPrivilege, Value: No Access
+Name: Users.13.SolEnable, Value: Disabled
+Name: ADGroup.1.Name, Value: 
+Name: Users.19.ProtocolEnable, Value: Disabled
+Name: Users.31.IpmiLanPrivilege, Value: No Access
+Name: SupportAssist.1.HostOSProxyConfigured, Value: No
+Name: LDAP.1.Port, Value: 389
+Name: SNMPTrapIPv4.2.State, Value: Disabled
+Name: IPBlocking.1.PenaltyTime, Value: 60
+Name: Users.4.SHA512v3Key, Value: 
+Name: SecurityCertificate.6.CertificateType, Value: TPM_IAK
+Name: Users.16.SourceIPTimeout, Value: 0
+Name: IDModule.1.AllowBIOSUpdate, Value: Enabled
+Name: Security.1.PasswordRequireNumbers, Value: Disabled
+Name: Users.6.Enable, Value: Disabled
+Name: Users.24.ProtocolEnable, Value: Disabled
+Name: SEKM.1.AutoSecure, Value: Enabled
+Name: SNMPAlert.2.State, Value: Disabled
+Name: Roles.6.Name, Value: 
+Name: Users.32.SNMPv3AuthenticationPassphrase, Value: None
+Name: IPBlocking.1.RangeMask3, Value: 255.255.255.0
+Name: Users.9.SNMPv3PrivacyPassphrase, Value: None
+Name: IPv6.1.Address11, Value: ::
+Name: SerialCapture.1.SerialDataSize, Value: 0
+Name: SecurityCertificate.7.IssuerOrganization, Value: Nuvoton Technology Corporation
+Name: LDAP.1.GroupObjectClass, Value: 
+Name: Users.32.PrivacyProtocol, Value: AES-256
+Name: VirtualMedia.1.Attached, Value: AutoAttach
+Name: SecurityCertificate.2.SubjectOrganizationalUnit, Value: PowerEdge
+Name: InventoryHash.1.SystemConfigHash, Value: 632269d5bdf2965c15e40797f79e31a928146ab0dae98340642fb6e93909033a
+Name: Users.16.SHA384v3Key, Value: 
+Name: Users.23.SourceIPTimeout, Value: 0
+Name: SNMPTrapIPv4.2.DestinationNum, Value: 1
+Name: Users.25.IpmiLanPrivilege, Value: No Access
+Name: Users.32.SHA384v3Key, Value: 
+Name: ActiveDirectory.1.Enable, Value: Disabled
+Name: Security.1.CsrOrganizationUnit, Value: 
+Name: IPv6.1.DNS3, Value: ::
+Name: Info.1.ServerGen, Value: 17G
+Name: Users.13.Role, Value: ReadOnly
+Name: PlatformCapability.1.thermalmanagedbyparent, Value: SelfPowered
+Name: LDAPRoleGroup.12.Role, Value: ReadOnly
+Name: PlatformCapability.1.NvidiaGPUBaseboardMgtEnable, Value: Disabled
+Name: SPDM.1.DeviceList, Value: 1000:00A5:1028:2114,1000:00A5:1028:2115,1000:00A5:1028:2117,1000:00A5:1028:213A,1000:00A5:1028:213B,1000:00A5:1028:213C,1000:00A5:1028:213E,1000:00A5:1028:213F,1000:00A5:1028:2140,1000:00A5:1028:2141,1000:00A5:1028:2142,1000:00A5:1028:2209,1000:00A5:1028:220A,10DF:F400:10DF:F410,10DF:F400:10DF:F411,10DF:F400:10DF:F422,1000:00A5:1028:22CB,1000:00B3:1028:22D2,1000:00B3:1028:22D3,1000:00A5:1028:22CC,10DF:F500:10DF:F522,10DF:F500:10DF:F523,1235:c241:1028:2382,1000:00B3:1028:23CB,1000:00B3:1028:23CD
+Name: nvcore.1.NVcoreWriteProtectRequest, Value: RequestDisabled
+Name: SSHCrypto.1.HostKeyAlgorithms, Value: rsa-sha2-512,rsa-sha2-256,ecdsa-sha2-nistp256,ssh-ed25519
+Name: Users.22.SHA512v3Key, Value: 
+Name: Users.16.SolEnable, Value: Disabled
+Name: DelegatedAuth.1.Issuer, Value: 
+Name: NIC.1.VLanPort, Value: Both
+Name: Users.28.SHA384v3Key, Value: 
+Name: IPMISOL.1.BaudRate, Value: 115200
+Name: PCIeVDM.1.PCIIDList7, Value: 
+Name: SupportAssist.1.DefaultShareName, Value: 
+Name: SecurityCertificate.7.SerialNumber, Value: 57:77:1E:E2:78:20:ED:54:EF:13
+Name: SecurityCertificate.1.SubjectCommonName, Value: 6c3c8c933111
+Name: SysInfo.1.FWVersion, Value: 0005312E322E36
+Name: IPv4.1.LinkLocalFallback, Value: Disabled
+Name: SecurityCertificate.3.SerialNumber, Value: 9C:A2:81:51:84:26:F5:4F:A2:23:EA:FF:8B:FD:6B:DF
+Name: Users.7.IPMIKey, Value: 
+Name: SNMPAlert.4.Destination, Value: 
+Name: Users.6.UserName, Value: 
+Name: Users.28.PrivacyProtocol, Value: AES-256
+Name: SecurityCertificate.3.CertificateType, Value: SCV_FW_INVENTORY
+Name: UserDomain.8.Name, Value: 
+Name: Users.17.EnableSNMPv3Passphrase, Value: Disabled
+Name: IPv4.1.DNS3, Value: 0.0.0.0
+Name: Users.23.AuthenticationProtocol, Value: SHA-384
+Name: SerialRedirection.1.Enable, Value: Enabled
+Name: Users.17.ProtocolEnable, Value: Disabled
+Name: SEKMServices.1.BOSSStatus, Value: Ready
+Name: Users.24.PasswordHashSalt, Value: 
+Name: NTPConfigGroup.1.NTP3, Value: 
+Name: LDAPRoleGroup.1.Role, Value: ReadOnly
+Name: Security.1.CsrLocalityName, Value: 
+Name: Autodiscovery.1.EnableIPChangeAnnounceFrommDNS, Value: Enabled
+Name: RFS.2.WriteProtected, Value: Read Only
+Name: LDAP.1.BaseDN, Value: 
+Name: Users.21.IPMIKey, Value: 
+Name: SecurityCertificate.2.IssuerState, Value: Texas
+Name: ADGroup.5.Name, Value: 
+Name: Users.11.SNMPv3PrivacyPassphrase, Value: None
+Name: LDAPRoleGroup.9.DN, Value: 
+Name: ADGroup.6.Name, Value: 
+Name: Users.2.EnableSNMPv3Passphrase, Value: Disabled
+Name: ActiveDirectory.1.DCLookupEnable, Value: Disabled
+Name: Users.3.ProtocolEnable, Value: Disabled
+Name: Roles.25.Privileges, Value: 1
+Name: DelegatedAuthDCM.2.ServiceEnabled, Value: Enabled
+Name: Users.9.SNMPv3AuthenticationPassphrase, Value: None
+Name: Security.1.CsrCountryCode, Value: US
+Name: PCIeVDM.1.PCIIDList2, Value: 
+Name: Lockdown.1.SystemLockdown, Value: Disabled
+Name: Users.14.SHA512v3Key, Value: 
+Name: SNMPTrapIPv6.2.DestinationNum, Value: 1
+Name: Roles.16.Name, Value: 
+Name: Users.17.PrivacyProtocol, Value: AES-256
+Name: Roles.26.Name, Value: 
+Name: Users.27.ProtocolEnable, Value: Disabled
+Name: Users.32.Password, Value: None
+Name: UserDomain.10.Name, Value: 
+Name: Users.30.SHA512v3Key, Value: 
+Name: Users.11.SourceIPTimeout, Value: 0
+Name: Users.21.IpmiSerialPrivilege, Value: No Access
+Name: Users.8.Enable, Value: Disabled
+Name: RFS.2.IgnoreCertWarning, Value: Yes
+Name: Users.14.Enable, Value: Disabled
+Name: OS-BMC.1.UsbNicIpv6Address, Value: fde1:53ba:e9a0:de11::1
+Name: Users.18.SHA512v3Key, Value: 
+Name: RedfishEventing.1.IgnoreCertificateErrors, Value: Yes
+Name: Users.15.Enable, Value: Disabled
+Name: SNMPAlert.2.SNMPv3Username, Value: 
+Name: IOIDOpt.1.VirtualAddressPersistencePolicyAuxPwrd, Value: WarmReset, ColdReset
+Name: PLDMConfiguration.1.PERCFWUpdate, Value: Disabled
+Name: Users.26.PasswordHashSalt, Value: 
+Name: SecurityCertificate.8.CertificateType, Value: TPM_EK_RSA
+Name: SecurityCertificate.4.IssuerCountryCode, Value: US
+Name: SNMPTrapIPv6.1.DestinationNum, Value: 1
+Name: SysLog.1.SysLogFormat, Value: RFC5424
+Name: Users.24.IPMIKey, Value: 
+Name: Users.9.PasswordHashSalt, Value: 
+Name: SNMPAlert.5.SNMPv3Username, Value: 
+Name: Network.1.DNSRegister, Value: Disabled
+Name: Users.17.SourceIPTimeout, Value: 0
+Name: SNMPTrapIPv6.3.DestIPv6Addr, Value: ::
+Name: IPMISerial.1.ConnectionMode, Value: Basic
+Name: VNCServer.1.ActiveSessions, Value: 0
+Name: Users.16.ProtocolEnable, Value: Disabled
+Name: Users.4.EnableSNMPv3Passphrase, Value: Disabled
+Name: Users.30.SNMPv3PrivacyPassphrase, Value: None
+Name: NTPConfigGroup.1.NTP4SecurityKeyNumber, Value: 1
+Name: SecurityCertificate.4.CertValidFrom, Value: Nov  1 22:55:00 2025 GMT
+Name: Roles.31.Name, Value: 
+Name: Users.11.Password, Value: None
+Name: SecurityCertificate.4.SubjectOrganizationalUnit, Value: Remote Access Group
+Name: Users.25.SHA384v3Key, Value: 
+Name: VirtualConsole.1.WebRedirect, Value: Disabled
+Name: Users.20.Enable, Value: Disabled
+Name: LDAPRoleGroup.12.DN, Value: 
+Name: SysLog.1.secureclientauth, Value: Anonymous
+Name: Users.21.SourceIPTimeout, Value: 0
+Name: USB.1.ManagementPortMode, Value: iDRAC Direct Only
+Name: SecurityCertificate.3.IssuerOrganization, Value: Dell Technologies Inc.
+Name: Users.20.AuthenticationProtocol, Value: SHA-384
+Name: Users.22.SNMPv3AuthenticationPassphrase, Value: None
+Name: Users.3.Role, Value: ReadOnly
+Name: Users.2.IPMIKey, Value: EA4F150A02AE1970552D551AB73E43815514C57F9D9CEECEFFA20165DB18482C
+Name: IntegratedDatacenter.1.DiscoveryEnable, Value: Disabled
+Name: ActiveDirectory.1.GCRootDomain, Value: 
+Name: ActiveDirectory.1.AuthTimeout, Value: 120
+Name: SNMPAlert.8.Destination, Value: 
+Name: PCIeVDM.1.CheckPCIID, Value: 
+Name: Users.27.UserName, Value: 
+Name: UserDomain.21.Name, Value: 
+Name: SysLog.1.Server1, Value: 
+Name: ServiceModule.1.SoftwareRAIDSupported, Value: Disabled
+Name: Security.1.FIPSMode, Value: Disabled
+Name: SecureDefaultPassword.1.ForceChangePassword, Value: False
+Name: Users.14.IpmiLanPrivilege, Value: No Access
+Name: SecurityCertificate.7.CertificateInstance, Value: 1
+Name: Users.22.AuthenticationProtocol, Value: SHA-384
+Name: Users.2.AuthenticationProtocol, Value: SHA-384
+Name: Roles.10.Name, Value: 
+Name: SecurityCertificate.8.CertValidTo, Value: Dec 19 01:24:58 2044 GMT
+Name: VirtualConsole.1.TimeoutEnable, Value: Disabled
+Name: Roles.7.Privileges, Value: 1
+Name: ActiveDirectory.1.GCLookupEnable, Value: Disabled
+Name: Users.14.EnableSNMPv3Passphrase, Value: Disabled
+Name: LDAP.1.Server, Value: 
+Name: Users.32.IPMIKey, Value: 
+Name: Users.26.SHA512v3Key, Value: 
+Name: RFS.2.Status, Value: Done
+Name: Users.7.Enable, Value: Disabled
+Name: LDAP.1.GroupAttribute, Value: 
+Name: Users.1.ProtocolEnable, Value: Disabled
+Name: Users.22.PasswordHashSalt, Value: 
+Name: SecurityCertificate.1.IssuerCountryCode, Value: US
+Name: Users.14.ProtocolEnable, Value: Disabled
+Name: Users.6.IpmiSerialPrivilege, Value: No Access
+Name: SecurityCertificate.5.CertValidFrom, Value: Jul  1 03:19:42 2025 GMT
+Name: WebServer.1.HostHeaderCheck, Value: Enabled
+Name: Users.27.AuthenticationProtocol, Value: SHA-384
+Name: Users.4.SolEnable, Value: Disabled
+Name: Roles.18.Privileges, Value: 1
+Name: NIC.1.SwitchPortConnection, Value: ethernet1/1/8
+Name: Users.7.SHA384v3Key, Value: 
+Name: PCIeVDM.1.PCIIDList8, Value: 
+Name: Users.14.PrivacyProtocol, Value: AES-256
+Name: SecurityCertificate.7.IssuerState, Value: 
+Name: Users.27.SHA512v3Key, Value: 
+Name: Users.7.IpmiSerialPrivilege, Value: No Access
+Name: ServiceModule.1.WatchdogState, Value: Disabled
+Name: Users.26.EnableSNMPv3Passphrase, Value: Disabled
+Name: UserDomain.4.Name, Value: 
+Name: Users.11.SHA512v3Key, Value: 
+Name: OS-BMC.1.UsbNicIpNetmask, Value: 255.255.0.0
+Name: Users.9.SHA384v3Key, Value: 
+Name: IPv6.1.Address15, Value: ::
+Name: SecurityCertificate.1.SubjectCountryCode, Value: US
+Name: LDAP.1.UserAttribute, Value: 
+Name: PlatformCapability.1.WitnessCapable, Value: Disabled
+Name: Roles.30.Privileges, Value: 1
+Name: PlatformCapability.1.SerialDB9PCapable, Value: Enabled
+Name: Users.17.UserName, Value: 
+Name: Users.30.SNMPv3AuthenticationPassphrase, Value: None
+Name: SecurityCertificate.7.IssuerOrganizationalUnit, Value: 
+Name: Users.13.SHA384v3Key, Value: 
+Name: Users.8.EnableSNMPv3Passphrase, Value: Disabled
+Name: Security.1.CsrStateName, Value: 
+Name: SNMPAlert.1.SNMPv3Username, Value: 
+Name: Users.7.PasswordHashSalt, Value: 
+Name: Users.27.Password, Value: None
+Name: Users.23.SHA512v3Key, Value: 
+Name: SecurityCertificate.6.CertValidTo, Value: Dec 30 14:06:48 2037 GMT
+Name: ADGroup.8.Name, Value: 
+Name: SecurityCertificate.2.ExpiryState, Value: Valid
+Name: UserDomain.5.Name, Value: 
+Name: SNMPTrapIPv4.4.DestinationNum, Value: 1
+Name: UserDomain.9.Name, Value: 
+Name: Users.10.Password, Value: None
+Name: Users.31.ProtocolEnable, Value: Disabled
+Name: SecurityCertificate.7.IssuerLocality, Value: 
+Name: Users.25.Enable, Value: Disabled
+Name: Users.21.SNMPv3PrivacyPassphrase, Value: None
+Name: Users.5.IPMIKey, Value: 
+Name: Network.1.DNSDomainNameFromDHCP, Value: Enabled
+Name: Users.11.SolEnable, Value: Disabled
+Name: Users.6.EnableSNMPv3Passphrase, Value: Disabled
+Name: Users.21.AuthenticationProtocol, Value: SHA-384
+Name: SNMPAlert.5.Destination, Value: 
+Name: SNMPTrapIPv4.2.DestIPv4Addr, Value: 0.0.0.0
+Name: Users.4.AuthenticationProtocol, Value: SHA-384
+Name: SSH.1.RotateHostKeyRequested, Value: False
+Name: RFS.1.Status, Value: Done
+Name: SecurityCertificate.8.SubjectCommonName, Value: 
+Name: PCIeVDM.1.AllowFQDD, Value: 
+Name: ADGroup.1.Role, Value: ReadOnly
+Name: Users.19.Role, Value: ReadOnly
+Name: ActiveDirectory.1.GlobalCatalog2, Value: 
+Name: Users.7.IpmiLanPrivilege, Value: No Access
+Name: Users.9.UserName, Value: 
+Name: Roles.21.Name, Value: 
+Name: NIC.1.Speed, Value: 1000
+Name: Users.5.SHA384v3Key, Value: 
+Name: IPv4.1.Netmask, Value: 255.255.254.0
+Name: Users.25.SolEnable, Value: Disabled
+Name: SNMPAlert.4.SNMPv3UserID, Value: 0
+Name: Users.21.PrivacyProtocol, Value: AES-256
+Name: Users.31.EnableSNMPv3Passphrase, Value: Disabled
+Name: Users.20.SNMPv3PrivacyPassphrase, Value: None
+Name: Users.4.IPMIKey, Value: 
+Name: Users.1.SHA512v3Key, Value: 
+Name: Users.1.Role, Value: ReadOnly
+Name: Users.16.SNMPv3AuthenticationPassphrase, Value: None
+Name: UserDomain.28.Name, Value: 
+Name: Users.11.IPMIKey, Value: 
+Name: SecurityCertificate.7.IssuerCountryCode, Value: TW
+Name: SNMPAlert.1.SNMPv3UserID, Value: 0
+Name: IPv6.1.Address3, Value: ::
+Name: ServiceModule.1.WatchdogResetTime, Value: 480
+Name: Users.23.SNMPv3PrivacyPassphrase, Value: None
+Name: IPv4.1.StaticDNS1, Value: 100.80.0.80
+Name: SupportAssist.1.HostOSProxyUserName, Value: 
+Name: Time.1.TimeZoneOffset, Value: 0
+Name: SNMPTrapIPv4.4.DestIPv4Addr, Value: 0.0.0.0
+Name: IDModule.1.AllowIDRACUpdate, Value: Enabled
+Name: SecurityCertificate.2.SerialNumber, Value: C8:B4:32:1D:99:6A:80:48:A7:FB:65:82:08:A9:C7:54
+Name: SupportAssist.1.EventBasedAutoCollection, Value: Disabled
+Name: Users.20.UserName, Value: 
+Name: Redfish.1.iDRACRebootInProgress, Value: False
+Name: Users.25.AuthenticationProtocol, Value: SHA-384
+Name: VirtualConsole.1.EncryptEnable, Value: Enabled
+Name: Autodiscovery.1.EnableMDNS, Value: Enabled
+Name: 8021XSecurity.1.ClientCertificateType, Value: DefaultIDEVID
+Name: Users.26.IpmiSerialPrivilege, Value: No Access
+Name: Users.11.EnableSNMPv3Passphrase, Value: Disabled
+Name: Users.24.PrivacyProtocol, Value: AES-256
+Name: Users.6.ProtocolEnable, Value: Disabled
+Name: Users.25.SNMPv3AuthenticationPassphrase, Value: None
+Name: DelegatedAuthDCM.2.Mode, Value: Mixed
+Name: Users.2.IpmiLanPrivilege, Value: Administrator
+Name: Users.32.UserName, Value: 
+Name: Users.30.AuthenticationProtocol, Value: SHA-384
+Name: OS-BMC.1.UsbNicIpAddress, Value: 169.254.1.1
+Name: SecurityCertificate.2.CertificateInstance, Value: 1
+Name: UserDomain.29.Name, Value: 
+Name: SecurityCertificate.6.SubjectState, Value: TX
+Name: SecurityCertificate.6.IssuerState, Value: Texas
+Name: SecurityCertificate.5.IssuerOrganization, Value: Dell Technologies Inc.
+Name: VirtualConsole.1.Enable, Value: Enabled
+Name: SPDM.1.PSUEnable, Value: Disabled
+Name: PlatformCapability.1.ASHRAECapable, Value: Enabled
+Name: VNCServer.1.LowerEncryptionBitLength, Value: Disabled
